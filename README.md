@@ -1,6 +1,8 @@
 # ISTE240-FinalProject
 
-1. Shared Elements (All Pages)
+CSS General Style => Geetha
+
+1. Shared Elements (All Pages) => Alan
 #site-header — Contains the website header, logo, and navigation.
 #main-nav — Main navigation bar connecting all pages.
 .site-logo — Displays the Cub Quest website name/logo
@@ -10,7 +12,7 @@
 .mascot — Displays the tiger mascot throughout the website.
 .active — Highlights the currently selected navigation item.
 
-2. Home Page (index.html)
+2. Home Page (index.html) => Geetha
 #home — Main container for the homepage content.
 .hero — Main introductory section of the homepage.
 .hero-title — Displays the slogan: "Navigate. Create. Command. Repeat!"
@@ -18,7 +20,7 @@
 .mascot — Displays the large tiger mascot.
 .get-started — Button directing users to the introduction page.
 
-3. Introduction Page (introduction.html)
+3. Introduction Page (introduction.html) => Dylan
 #introduction — Main container for the introduction page.
 .intro-title — Displays the introduction heading.
 .intro-grid — Organizes the introductory information into three sections.
@@ -26,7 +28,7 @@
 .requirements — Displays required software, materials, and prerequisites.
 .next-button — Directs users to the next page or lesson.
 
-4. Topics Overview (topics.html)
+4. Topics Overview (topics.html) => Gabi
 #topics — Main container for the topics overview.
 .topics-title — Displays the page heading.
 .topic-grid — Organizes the available UNIX topics.
@@ -36,7 +38,7 @@
 .start-topic — Button directing users to the selected topic's lessons.
 Topic categories: Navigation Commands, File Manipulation Commands, Management Commands, and Text Editors.
 
-5. Topic / Lesson Page (lesson.html)
+5. Topic / Lesson Page (lesson.html) => 
 #lesson — Main container for individual lessons.
 .lesson-layout — Organizes the sidebar and lesson content.
 .lesson-content — Contains the educational material.
@@ -50,7 +52,7 @@ Topic categories: Navigation Commands, File Manipulation Commands, Management Co
 .previous-button — Navigates to the previous lesson.
 .next-button — Navigates to the next lesson.
 
-6. Sidebar Navigation (Shared Component)
+6. Sidebar Navigation (Shared Component) => Syd
 #sidebar — Main sidebar container for navigating topics and lessons.
 .sidebar-toggle — Button that opens or collapses the sidebar.
 .sidebar-menu — Contains the list of topics and lessons.
@@ -61,7 +63,7 @@ Topic categories: Navigation Commands, File Manipulation Commands, Management Co
 .collapsed — Applies styling when the sidebar is collapsed.
 
 7. Mobile behavior: The sidebar collapses into a small toggle icon to save screen space.
-Quiz Page (quiz.html)
+Quiz Page (quiz.html) =>
 #quiz — Main container for the quiz page.
 .quiz-container — Holds the quiz interface.
 .quiz-title — Displays the quiz title.
@@ -76,7 +78,7 @@ Quiz Page (quiz.html)
 .next-question — Button that advances to the next question.
 .quiz-results — Displays the final quiz score and results.
 
-8. About Us Page (about.html)
+8. About Us Page (about.html) =>
 #about — Main container for the About Us page.
 .about-title — Displays the page heading.
 .about-description — Explains the purpose and goals of Cub Quest.
@@ -84,7 +86,7 @@ Quiz Page (quiz.html)
 .team-member — Displays information about an individual team member.
 .project-goals — Highlights the educational goals of the website.
 
-9. Help / References Page (help.html)
+9. Help / References Page (help.html) =>
 #help — Main container for the Help page.
 .help-title — Displays the page heading.
 .faq — Contains frequently asked questions.
@@ -93,7 +95,7 @@ Quiz Page (quiz.html)
 .resource-link — Links to external UNIX documentation and tutorials.
 .contact-info — Provides contact or support information, if included.
 
-10. Progress Page (progress.html) — Optional
+10. Progress Page (progress.html) — Optional =>
 #progress — Main container for tracking learning progress.
 .progress-title — Displays the progress page heading.
 .progress-bar — Visually displays lesson completion.
