@@ -15,4 +15,6 @@
         <li><a href="help.html">Help</a></li>
       </ul>
     </nav>
+    
+    <img class="mascot" src="<?php echo($level); ?>mascot.png" alt="mascot">
 </header>
