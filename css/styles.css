@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lemonada:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* 
+base stylesheet 
+shared styles for all website pages
+*/
+
+:root {
+    --primary: #A7727D;
+    --background: #F9F5E7;
+    --text: #1E1E1E;
+    --white: #FFFFFF;
+    --card-bg: #F2E1D5;
+
+    --font-heading: 'Lemonada', cursive;
+    --font-body: 'Poppins', sans-serif;
+}
+
+/*global reset*/
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/*typography*/
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    line-height: 1.4;
+    margin-top: 0;
+}
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+h2 {
+    font-size: 1.75rem;
+}
+h3 {
+    font-size: 1.25rem;
+}
+p {
+    margin: 0 0 1rem;
+}
+
+/*links*/
+a {
+    color: var(--text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+a:hover {
+    color: #70434D;
+}
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #70434D;
+    outline-offset: 4px;
+}
+
+/*reusable buttons*/
+button,
+.btn,
+.next-button,
+.previous-button,
+.start-topic,
+.get-started {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--text);
+    border-radius: 25px;
+    background-color: var(--text);
+    color: var(--white);
+    font: 600 1rem var(--font-body);
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s,
+                transform 0.2s;
+}
+button:hover,
+.btn:hover,
+.next-button:hover,
+.previous-button:hover,
+.start-topic:hover,
+.get-started:hover {
+    background-color: #70434D;
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/*image*/
+img {
+    max-width: 100%;
+    height: auto;
+}
+/*shared mascot styling*/
+.mascot {
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/*shared content width*/
+#main-content {
+    width: min(100% - 2rem, 1200px);
+    margin-inline: auto;
+}
+
+/*reusable cards*/
+.card {
+    padding: 1.5rem;
+    background-color: var(--card-bg);
+    border-radius: 18px;
+}
+
+/*skip navigation link*/
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    padding: 0.75rem 1rem;
+    background: var(--white);
+    color: var(--text);
+    z-index: 1000;
+}
+.skip-link:focus {
+    top: 1rem;
+}
+
+/*code formatting*/
+code, pre {
+    font-family: Consolas, Monaco, monospace;
+}
+pre {
+    overflow-x: auto;
+}
+
+/*responsive defaults*/
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+    #main-content {
+        width: min(100% - 1.5rem, 1200px);
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

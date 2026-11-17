@@ -1,0 +1,143 @@
+
+/*homepage css*/
+
+#home {
+    position: relative;
+    min-height: 75vh;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+}
+
+/*left slogan*/
+.hero-heading {
+    text-align: center;
+    z-index: 1;
+}
+.hero-title {
+    padding: 1.5rem;
+    border-radius: 20px;
+    background-color: #D9BFC0;
+    font-size: clamp(1.4rem, 2.4vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.9;
+    text-align: left;
+}
+.get-started {
+    margin-top: 1.5rem;
+}
+
+/*center mascot*/
+.hero-mascot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+.hero-mascot .mascot {
+    width: 100%;
+    max-width: 370px;
+    object-fit: contain;
+}
+
+/*right description*/
+.hero-description {
+    text-align: center;
+    z-index: 1;
+}
+.hero-description h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.hero-description p {
+    font-size: 0.95rem;
+}
+
+/*decorative doodles*/
+.doodle {
+    position: absolute;
+    width: 75px;
+    pointer-events: none;
+    z-index: 0;
+}
+.doodle-eyes {
+    top: 10%;
+    left: 32%;
+    width: 65px;
+}
+.doodle-peace {
+    top: 18%;
+    right: 32%;
+}
+.doodle-boom {
+    top: 5%;
+    right: 5%;
+    width: 90px;
+}
+.doodle-cap {
+    bottom: 5%;
+    left: 30%;
+    width: 85px;
+}
+
+/*tablet layout*/
+@media (max-width: 900px) {
+    #home {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+    .hero-description {
+        grid-column: 1 / -1;
+        max-width: 550px;
+        margin: auto;
+    }
+}
+
+/*mobile layout*/
+@media (max-width: 600px) {
+    #home {
+        display: flex;
+        flex-direction: column;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+    .hero-heading {
+        order: 2;
+        width: 100%;
+    }
+    .hero-title {
+        text-align: center;
+    }
+    .hero-mascot {
+        order: 1;
+    }
+    .hero-mascot .mascot {
+        max-width: 250px;
+    }
+    .hero-description {
+        order: 3;
+    }
+    .doodle {
+        width: 45px;
+    }
+    .doodle-eyes {
+        top: 4%;
+        left: 4%;
+    }
+    .doodle-peace {
+        top: 20%;
+        right: 5%;
+    }
+    .doodle-boom {
+        top: 35%;
+        right: 2%;
+    }
+    .doodle-cap {
+        bottom: 8%;
+        left: 3%;
+    }
+}
