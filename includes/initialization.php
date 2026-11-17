@@ -8,6 +8,7 @@
     <title>
         <?php echo($title); ?>
     </title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/site-footer.css">
     <link rel="stylesheet" href="css/site-header.css">
+    <?php echo($stylesheets); ?>
 </head>

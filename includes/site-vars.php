@@ -1,5 +1,5 @@
 <?php 
-    // copy this block of php into every site
+    // copy the code (don't include this)
     
     // For initializing all CSS files
     // include this in place of the head section of each page
@@ -7,6 +7,11 @@
 
     $title = 'Change the variable $title!';
     $level = ''; // how many directories down from index? ("../" or "./" or "../../" etc.)
+    $stylesheets = ''; // stylesheet for specific web page content when needed
 
-    include("includes/initialization.php")
+    include("includes/initialization.php");
+?>
+
+<?php 
+    include("includes/site-footer.php");
 ?>
