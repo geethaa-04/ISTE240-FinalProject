@@ -1,61 +1,75 @@
 <?php 
-    // api terminal 
     header("Cross-Origin-Opener-Policy: same-origin");
     header("Cross-Origin-Embedder-Policy: require-corp");
 ?>
 
+
+
 <!doctype html>
-<html lang="en" style="height: 100%;">
-  <head>
-    <meta charset="utf-8" />
-    <title>CheerpX Getting Started</title>
-    <script type="module">
-      import * as CheerpX from "https://cxrtnc.leaningtech.com/1.2.8/cx.esm.js";
-      // The read-only disk image from Leaning Technologies' fast cloud backend
-      const cloudDevice = await CheerpX.CloudDevice.create(
-        "wss://disks.webvm.io/debian_large_20230522_5044875331.ext2"
-      );
-      // Read-write local storage for disk blocks, it is used both as a cache and as persisteny writable storage
-      const idbDevice = await CheerpX.IDBDevice.create("block1");
-      // A device to overlay the local changes to the disk with the remote read-only image
-      const overlayDevice = await CheerpX.OverlayDevice.create(
-        cloudDevice,
-        idbDevice
-      );
-      // Direct acces to files in your HTTP server
-      const webDevice = await CheerpX.WebDevice.create("");
-      // Convenient access to JavaScript binary data and strings
-      const dataDevice = await CheerpX.DataDevice.create();
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CheerpX Temporary Terminal</title>
+  <style>
+    body { margin: 0; background: #000; color: #fff; }
+    #console { width: 100vw; height: 100vh; margin: 0; padding: 8px; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <pre id="console"></pre>
 
-      const cx = await CheerpX.Linux.create({
-        mounts: [
-          { type: "ext2", path: "/", dev: overlayDevice },
-          { type: "dir", path: "/app", dev: webDevice },
-          { type: "dir", path: "/data", dev: dataDevice },
-          { type: "devs", path: "/dev" },
-        ],
-      });
+  <script type="module">
+    
+    // 1. Import CheerpX from Leaning Technologies CDN
+    import * as CheerpX from "https://cxrtnc.leaningtech.com/1.2.8/cx.esm.js";
 
-      // Interact with a console
-      cx.setConsole(document.getElementById("console"));
+    const sessionDbName = `cheerpx_temp_${crypto.randomUUID()}`;
 
-      // Run a full-featured shell in your browser.
-      await cx.run("/bin/bash", ["--login"], {
-        env: [
-          "HOME=/home/user",
-          "USER=user",
-          "SHELL=/bin/bash",
-          "EDITOR=vim",
-          "LANG=en_US.UTF-8",
-          "LC_ALL=C",
-        ],
-        cwd: "/home/user",
-        uid: 1000,
-        gid: 1000,
-      });
-    </script>
-  </head>
-  <body style="height: 100%; background: black;">
-    <pre id="console" style="height: 100%;"></pre>
-  </body>
+    window.addEventListener("pagehide", () => {
+      indexedDB.deleteDatabase(sessionDbName);
+    });
+
+    if (indexedDB.databases) {
+      const dbs = await indexedDB.databases();
+      for (const db of dbs) {
+        if (db.name && db.name.startsWith("cheerpx_temp_") && db.name !== sessionDbName) {
+          indexedDB.deleteDatabase(db.name);
+        }
+      }
+    }
+
+    // 2. Ensure this path points to a real .ext2 image on your server (or use CloudDevice)
+    const blockDevice = await CheerpX.CloudDevice.create(
+      "wss://disks.webvm.io/debian_large_20230522_5044875331.ext2"
+    );
+    const idbDevice = await CheerpX.IDBDevice.create(sessionDbName);
+    const overlayDevice = await CheerpX.OverlayDevice.create(blockDevice, idbDevice);
+
+    const cx = await CheerpX.Linux.create({
+      mounts: [
+        { type: "ext2", path: "/", dev: overlayDevice },
+        { type: "devs", path: "/dev" },
+        { type: "devpts", path: "/dev/pts" },
+        { type: "proc", path: "/proc" }
+      ]
+    });
+
+    const consoleEl = document.getElementById("console");
+    cx.setConsole(consoleEl);
+    consoleEl.focus();
+
+        await cx.run("/bin/chown", ["-R", "1000:1000", "/home/user"], {
+      uid: 0,
+      gid: 0
+    });
+
+    // 2. Start the interactive bash shell as standard user (uid 1000)
+    await cx.run("/bin/bash", ["--login"], {
+      env: ["HOME=/home/user", "TERM=xterm", "USER=user"],
+      cwd: "/home/user",
+      uid: 1000,
+      gid: 1000
+    });
+  </script>
+</body>
 </html>
