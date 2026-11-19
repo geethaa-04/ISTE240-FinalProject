@@ -1,0 +1,13 @@
+form div {
+    margin: 1em;
+}
+form div label {
+    float: left;
+    width: 10%;
+}
+form div.radio {
+    float: left;
+}
+.clearfix {
+    clear: both;
+}
