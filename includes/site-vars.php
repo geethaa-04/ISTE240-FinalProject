@@ -22,3 +22,7 @@
 <?php  // put this in place of the footer
     include("includes/site-footer.php");
 ?>
+
+<?php  // put this in place of the side nav
+    include("includes/site-nav.php");
+?>

@@ -10,6 +10,7 @@
     </title>
     <link rel="stylesheet" href="css/site-footer.css">
     <link rel="stylesheet" href="css/site-header.css">
+    <link rel="stylesheet" href="css/site-nav.css">
     <?php 
         echo($stylesheets);
     ?>
