@@ -54,6 +54,8 @@
 		</div>	
 	</form>
 
+    <a href="login.php">Return to Login</a>
+
     <?php  // put this in place of the footer
         include("includes/site-footer.php");
     ?>

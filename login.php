@@ -16,7 +16,7 @@
 		if(!empty($res) && password_verify($_POST["pass"], $res)) {
 			$_SESSION["login"] = true;
 			$_SESSION["name"] = $_POST["uname"];
-			header("Location: introduction.php");
+			header("Location: php/lesson-list-test.php");
 		}
 	}
 ?>

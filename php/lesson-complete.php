@@ -18,6 +18,7 @@
         $stmt->execute();
         $stmt->bind_result($user_id);
         $stmt->fetch();
+        $stmt->close();
 
         if(empty($user_id)) {
 			// throw an error idk

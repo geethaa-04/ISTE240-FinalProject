@@ -8,11 +8,11 @@
     <title>
         <?php echo($title); ?>
     </title>
-    <link rel="stylesheet" href="css/site-footer.css">
-    <link rel="stylesheet" href="css/site-header.css">
-    <link rel="stylesheet" href="css/site-nav.css">
+    <link rel="stylesheet" href="<?php echo($level); ?>css/site-footer.css">
+    <link rel="stylesheet" href="<?php echo($level); ?>css/site-header.css">
+    <link rel="stylesheet" href="<?php echo($level); ?>css/site-nav.css">
     <?php 
         echo($stylesheets);
     ?>
-    <script src="'.$level.'js/questionMonitor.js" defer></script>
+    <script src="js/questionMonitor.js" defer></script>
 </head>

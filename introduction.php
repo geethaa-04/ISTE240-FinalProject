@@ -13,17 +13,9 @@
 <body>
   <a class="skip-link" href="#introduction">Skip to main content</a>
 
-  <header class="site-header">
-    <a class="site-name" href="index.html">Cub Quest</a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="topics.html">Topics</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="help.html">Help</a></li>
-      </ul>
-    </nav>
-  </header>
+  <?php 
+        include("includes/site-header.php");
+  ?>
 
 <nav id="sidebar">
     <button type="button" class="sidebar-toggle">></button>
