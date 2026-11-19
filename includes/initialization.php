@@ -10,5 +10,8 @@
     </title>
     <link rel="stylesheet" href="css/site-footer.css">
     <link rel="stylesheet" href="css/site-header.css">
-    <?php echo($stylesheets); ?>
+    <?php 
+        echo($stylesheets);
+    ?>
+    <script src="'.$level.'js/questionMonitor.js" defer></script>
 </head>
