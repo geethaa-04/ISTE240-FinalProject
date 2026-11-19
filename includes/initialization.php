@@ -14,5 +14,5 @@
     <?php 
         echo($stylesheets);
     ?>
-    <script src="js/questionMonitor.js" defer></script>
+    <script src="<?php echo($level); ?>js/questionMonitor.js" defer></script>
 </head>

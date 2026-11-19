@@ -1,7 +1,6 @@
 <?php 
     // login page
-
-    session_name("cub_quest");
+	session_name("cub_quest");
 	session_start();
 
     if (!empty($_POST['uname']) && !empty($_POST['pass'])) {
