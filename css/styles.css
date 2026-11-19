@@ -17,6 +17,22 @@ shared styles for all website pages
     --font-body: 'Poppins', sans-serif;
 }
 
+/*labeling for grid*/
+header{
+    grid-area: header;
+}
+nav{
+    grid-area: sidebar;
+}
+main{
+    grid-area: main;
+}
+footer{
+    grid-area: footer;
+}
+
+
+
 /*global reset*/
 * {
     box-sizing: border-box;
@@ -31,7 +47,16 @@ body {
     font-family: var(--font-body);
     font-size: 16px;
     line-height: 1.6;
+    /*formatting*/
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas: "header header"
+    "sidebar main"
+    "sidebar footer";
+
 }
+
 
 /*typography*/
 h1, h2, h3, h4, h5, h6 {
@@ -151,6 +176,7 @@ pre {
 @media (max-width: 768px) {
     body {
         font-size: 15px;
+        grid-template-columns: auto;
     }
     #main-content {
         width: min(100% - 1.5rem, 1200px);

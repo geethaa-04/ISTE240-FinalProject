@@ -5,3 +5,13 @@ ol{
 a{
     text-decoration: none;
 }
+
+#main-content{
+    float: left;
+}
+
+@media (max-width: 600px) {
+    .sidebar-menu {
+        display: none;
+    }
+}
