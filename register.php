@@ -45,7 +45,7 @@
 			<input type="password" name="pass" size="30" />
 		</div>
 		<div>
-			Password (again):
+			Retype Password:
 			<input type="password" name="pass2" size="30" />
 		</div>
 		<div class="clearfix">
