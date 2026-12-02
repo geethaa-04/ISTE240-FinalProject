@@ -3,9 +3,9 @@
 	  session_start();
 
     $title = "Networking Quiz | Cub Quest";
-    $level = "./";
+    $level = "../";
     $stylesheets = '
-    <link rel="stylesheet" href="css/quiz-base.css">';
+    <link rel="stylesheet" href="../css/quiz-base.css">';
 
     $lessonNumber = 199; 
     // quizzes will have 99 after the number (this is cuz of how the code 
