@@ -11,3 +11,7 @@ body {
     position: sticky;
     top: 100dvh;
 }
+
+.site-footer a {
+    color: #A7727D;
+}

@@ -38,21 +38,26 @@
     ?>
 
 	<main>
-		<form action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
+		<h1>
+			Login to Cub Quest
+		</h1>
+		<form class="login-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
 			<div>
-				User Name:
+				<p>User Name</p>
 				<input type="text" name="uname" size="30" />
 			</div>
 			<div>
-				Password:
+				<p>Password</p>
 				<input type="password" name="pass" size="30" />
 			</div>
 			<div class="clearfix">
-				<input type="reset" value="Reset Form" />
-				<input type="submit" value="Enter Site" />
-				<div>
-				<input type="button" value="Register" onclick="window.location='register.php'" />
-				</div>
+				<input class="submit-button" type="reset" value="Reset" />
+				<input class="submit-button" type="submit" value="Enter Site" />
+				<br>
+				<br>
+				
+				<input class="submit-button" type="button" value="Register" onclick="window.location='register.php'" />
+				
 			</div>	
 		</form>
 	</main>
