@@ -9,15 +9,15 @@
     <div class="site-header">
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="index.html"><div class="site-nav-button">Home</div></a></li>
-          <li><a href="topics.html"><div class="site-nav-button">Topics</div></a></li>
-          <li><a href="about.html"><div class="site-nav-button">About Us</div></a></li>
-          <li><a href="help.html"><div class="site-nav-button">Help</div></a></li>
+          <li><a href="index.php"><div class="site-nav-button">Home</div></a></li>
+          <li><a href="topics.php"><div class="site-nav-button">Topics</div></a></li>
+          <li><a href="about.php"><div class="site-nav-button">About Us</div></a></li>
+          <li><a href="help.php"><div class="site-nav-button">Help</div></a></li>
         </ul>
       </nav>
 
       <div class="site-name-container">
-        <a class="site-name" href="index.html">
+        <a class="site-name" href="index.php">
           <img class="site-logo" src="<?php echo($level); ?>images/logo.png" alt="Cub Quest Logo">
         </a>
       </div>

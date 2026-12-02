@@ -112,11 +112,15 @@
     top: 180px;
     left: 58%;
     transform: rotate(10deg);
+
+    z-index: -1;
 }
 .intro-eyes {
     width: 75px;
     bottom: 230px;
     left: 27%;
+
+    z-index: -1;
 }
 
 /*next button*/
