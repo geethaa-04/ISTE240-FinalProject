@@ -3,15 +3,17 @@
     color: #F9F5E7;
     display: grid;
     /*grid-template-columns: 10% 10% 100% 10%*/
-    grid-template-columns: 10% 100%;
+    grid-template-columns: 100% 10%;
 
 }
-.site-logo-container {
-    width: 100%;
-}
 .site-name-container {
+    position: relative;
     width: 100%;
     color:#F9F5E7;
+    right: 150%;
+}
+.site-name-container img {
+    width: 100%;
 }
 .site-mascot-container {
     width: 100%;
@@ -22,7 +24,7 @@
     width: 100%;
     position: relative;
     /*right:20%;*/
-    right:10%;
+    /*right:10%;*/
 }
 .site-nav ul {
     list-style-type: none;

@@ -3,5 +3,5 @@
 ?>
 
 <footer class="site-footer">
-    <p>&copy; Web & Mobile II, [Team Name]</p>
+    <p>&copy; Web & Mobile II, [<a href="<?php echo $level; ?>about.php">TEAM COOL</a>]</p>
 </footer>
