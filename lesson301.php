@@ -5,7 +5,8 @@
 
     $title = "Navigating Directories | Cub Quest";
     $level = "./";
-    $stylesheets = "";
+    $stylesheets = '
+    <link rel="stylesheet" href="css/lesson-base.css">';
 
     $lessonNumber = '301'; // lesson number
     $_SESSION['current_lesson'] = (int) $lessonNumber;
@@ -29,9 +30,6 @@
 
     <main id="lesson">
         <div class="lesson-layout">
-
-            
-
             <article class="lesson-content">
 
                 <h1 class="lesson-title">
