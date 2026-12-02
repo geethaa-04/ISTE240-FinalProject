@@ -15,7 +15,7 @@
 
         $correct = [];
 
-        $stmt = $mysqli->prepare("SELECT (Answer) FROM $tableName WHERE QuestionID=?");
+        $stmt = $mysqli->prepare("SELECT (Answer) FROM $tableName WHERE id=?");
 
         foreach ($_POST as $k => $v) {
             // when searching up "how to iterate through a POST in php" multiple posts suggested sanitization

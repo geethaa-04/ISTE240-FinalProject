@@ -246,7 +246,7 @@
   });
 
   // for checking completion
-  Array.from(document.getElementsByClassName("mark-complete")).forEach(button => {
+  Array.from(document.getElementsByClassName("question")).forEach(button => {
     button.addEventListener('click', function(event) {
       this.value = score;
       // console.log(score, " || ", questionCount);

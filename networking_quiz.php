@@ -7,10 +7,10 @@
     $stylesheets = '
     <link rel="stylesheet" href="css/quiz-base.css">';
 
-    $lessonNumber = '199'; 
+    $lessonNumber = 199; 
     // quizzes will have 99 after the number (this is cuz of how the code 
     // only accepts numbers and i didn't enough foresight :/)
-    $_SESSION['current_lesson'] = (int) $lessonNumber;
+    $_SESSION['current_lesson'] = $lessonNumber;
 ?>
 
 <!DOCTYPE html>
@@ -92,8 +92,10 @@
         <p class="quiz-score"></p>
         <p class="quiz-best-streak"></p>
         <form class="question-form"> <!-- check if score matches amount of questions as placed in database -->
-          <button type="submit" class="mark-complete" data-quiz-id="networking" 
+          <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
+          <button type="submit" class="question" data-quiz-id="networking" id="q1"
           name="1" value="" answered-correctly="false">Mark quiz as complete</button>
+          <!-- submission button above, just copy the entire form -->
         </form>
         <br>
           <button type="button" class="retry-quiz">Try again</button>

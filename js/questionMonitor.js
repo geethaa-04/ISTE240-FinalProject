@@ -3,6 +3,7 @@
 
 const level = "php/";
 const validatorUrl = `${level}question-validator.php`;
+const completionUrl = `${level}lesson-complete.php`;
 
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -28,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // fetch because php is only serverside
         console.log("lessons complete client side");
         try {
-            await fetch('lesson-complete.php', {
+            await fetch(completionUrl, {
                 method: 'POST'
             });
         } catch (error) {
