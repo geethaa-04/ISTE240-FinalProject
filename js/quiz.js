@@ -98,6 +98,8 @@
   var bestStreakText = results.querySelector(".quiz-best-streak");
   var retryButton = results.querySelector(".retry-quiz");
 
+  var questionCount = 0;// number of questions (used for marking quiz as complete)
+
   // quiz state
   var current = 0;      // index of the question on screen
   var score = 0;        // total correct answers
@@ -143,7 +145,7 @@
     feedback.hidden = true;
 
     progressLabel.textContent = "Question " + (current + 1) + " of " + questions.length;
-    progressBar.max = questions.length;
+    questionCount = progressBar.max = questions.length;
     progressBar.value = current + 1;
 
     nextButton.textContent = (current === questions.length - 1) ? "See results" : "Next question";
@@ -241,6 +243,18 @@
 
     renderQuestion();
     focusQuestion();
+  });
+
+  // for checking completion
+  Array.from(document.getElementsByClassName("mark-complete")).forEach(button => {
+    button.addEventListener('click', function(event) {
+      this.value = score;
+      // console.log(score, " || ", questionCount);
+      if (score != questionCount) {
+        event.preventDefault();
+        alert("Not all answers were answered correctly! Please try the quiz again.");
+      }
+    }, { capture: true });
   });
 
   //Start 

@@ -16,4 +16,5 @@
         echo($stylesheets);
     ?>
     <script src="<?php echo($level); ?>js/questionMonitor.js" defer></script>
+    <script src="<?php echo($level); ?>js/quiz.js" defer></script>
 </head>
