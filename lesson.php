@@ -1,14 +1,20 @@
 
 <?php
+    session_name("cub_quest");
+	session_start();
+
     $title = "Navigating Directories | Cub Quest";
-    $level = "";
+    $level = "./";
     $stylesheets = "";
+
+    $lessonNumber = '301'; // lesson number
+    $_SESSION['current_lesson'] = (int) $lessonNumber;
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
 
-<?php include("includes/initialization.php"); ?>
+<?php include($level."includes/initialization.php"); ?>
 
 <body>
 
@@ -106,6 +112,10 @@
                         <li>Move back using cd ..</li>
                         <li>Return home using cd ~</li>
                     </ol>
+                    <form class="question-form">
+                        <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
+                        <input type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                    </form>
                 </section>
 
                 <nav class="lesson-navigation"

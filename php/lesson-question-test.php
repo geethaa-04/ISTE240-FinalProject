@@ -8,7 +8,9 @@
     $stylesheets = '
     <link rel="stylesheet" href="css/">'; // stylesheet for specific web page content when needed
 
-    $lessonNumber = '1';
+    $lessonNumber = '1'; 
+    // lesson number, can be 101 (100 for the course #, 1 for the lesson #), 302, etc. 
+    // depending on the content category and the lesson it appears in
     $_SESSION['current_lesson'] = (int) $lessonNumber;
 ?>
 
@@ -16,6 +18,9 @@
 
 <?php  // put this in place of the side nav
     //include("includes/site-nav.php");
+    
+    // Please use this file as a demonstration for questions
+    // note that this file currently doesn't work due to the path set in place by questionMonitor.js to hit php/, where this file is already located
 ?>
 
 <!DOCTYPE html>
@@ -65,7 +70,7 @@
                 <input type="text" id="q3_facts" name="3"> <br>
             </div>
 
-            <button type="submit">Submit</button>
+            <input type="submit">Submit</input>
         </form>
 
         <?php  // put this in place of the footer

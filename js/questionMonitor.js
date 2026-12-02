@@ -1,7 +1,8 @@
 // for monitoring all .question class items for a custom attribute "answered-correctly"
 // also for catching submits and matching to lesson specific tables for 
 
-const validatorUrl = '<?= $level ?>question-validator.php';
+const level = "php/";
+const validatorUrl = `${level}question-validator.php`;
 
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -47,12 +48,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // validation of answers
 Array.from(document.getElementsByClassName("question-form")).forEach(qgroup => {
-    qgroup.addEventListener('submit', function(event) {
+    qgroup.addEventListener('submit', (event) => {
         event.preventDefault();
 
-        const questionData = new FormData(this);
+        const questionData = new FormData(event.target, event.submitter);
         
-        fetch('question-validator.php', {
+        console.log([...questionData.entries()]);
+
+        fetch(validatorUrl, {
             method: 'POST',
             body: questionData
         })
