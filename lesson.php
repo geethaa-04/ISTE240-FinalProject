@@ -17,19 +17,20 @@
 <?php include($level."includes/initialization.php"); ?>
 
 <body>
-
-    <a class="skip-link" href="#lesson">
-        Skip to main content
-    </a>
-
+    
     <?php include("includes/site-header.php"); ?>
+    <!-- <a class="skip-link" href="#lesson">
+        Skip to main content
+    </a> -->
+    
 
-        <?php include("includes/sidebar.php"); ?>
+    
 
     <main id="lesson">
         <div class="lesson-layout">
 
             <!-- Syd's sidebar will go here -->
+            <?php //include("includes/sidebar.php"); ?>
 
             <article class="lesson-content">
 

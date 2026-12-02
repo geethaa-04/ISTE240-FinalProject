@@ -21,7 +21,7 @@ shared styles for all website pages
 header{
     grid-area: header;
 }
-nav{
+body > nav{
     grid-area: sidebar;
 }
 main{
@@ -53,7 +53,7 @@ body {
     grid-template-rows: auto auto auto;
     grid-template-areas: "header header"
     "sidebar main"
-    "sidebar footer";
+    "footer footer";
 
 }
 
