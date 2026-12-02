@@ -1,7 +1,7 @@
 // for monitoring all .question class items for a custom attribute "answered-correctly"
 // also for catching submits and matching to lesson specific tables for 
 
-const level = "php/";
+// const level = "php/";
 const validatorUrl = `${level}question-validator.php`;
 const completionUrl = `${level}lesson-complete.php`;
 

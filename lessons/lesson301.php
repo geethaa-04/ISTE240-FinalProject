@@ -4,7 +4,7 @@
 	session_start();
 
     $title = "Navigating Directories | Cub Quest";
-    $level = "./";
+    $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="css/lesson-base.css">';
 
@@ -19,14 +19,14 @@
 
 <body>
     
-    <?php include("includes/site-header.php"); ?>
+    <?php include($level."includes/site-header.php"); ?>
     <!-- <a class="skip-link" href="#lesson">
         Skip to main content
     </a> -->
     
 
     <!-- Syd's sidebar will go here -->
-    <?php include("includes/site-nav.php"); ?>
+    <?php include($level."includes/site-nav.php"); ?>
 
     <main id="lesson">
         <div class="lesson-layout">
@@ -139,7 +139,7 @@
         </div>
     </main>
 
-    <?php include("includes/site-footer.php"); ?>
+    <?php include($level."includes/site-footer.php"); ?>
 
 </body>
 </html>
