@@ -33,8 +33,9 @@
         <p class="topic-description">
           Connect securely to remote servers and transfer web files over SSH using <code>ssh</code> and <code>scp</code>.
         </p>
-        <a href="lessons/networking.html" class="start-topic">Start Topic</a>
+        <a href="lessons/lesson101.php" class="start-topic">Start Topic</a>
       </article>
+      <br>
 
       <!--2: Absolute and Relative Paths -->
       <article class="topic-card">
@@ -43,8 +44,9 @@
         <p class="topic-description">
           Locate files and directories across the UNIX directory tree starting from root (<code>/</code>) or your current working directory.
         </p>
-        <a href="lessons/paths.html" class="start-topic">Start Topic</a>
+        <a href="lessons/lesson201.php" class="start-topic">Start Topic</a>
       </article>
+      <br>
 
       <!--3: Basic Commands -->
       <article class="topic-card">
@@ -53,8 +55,9 @@
         <p class="topic-description">
           Navigate, inspect, create, and remove files and directories using <code>cd</code>, <code>ls</code>, <code>pwd</code>, <code>mkdir</code>, and <code>rm</code>.
         </p>
-        <a href="lessons/basic-commands.html" class="start-topic">Start Topic</a>
+        <a href="lessons/lesson301.php" class="start-topic">Start Topic</a>
       </article>
+        <br>
 
       <!--4: Text Processing -->
       <article class="topic-card">
@@ -63,8 +66,9 @@
         <p class="topic-description">
           View file contents, search for text patterns, and edit files directly in the terminal with <code>cat</code>, <code>grep</code>, <code>nano</code>, and <code>vim</code>.
         </p>
-        <a href="lessons/text-processing.html" class="start-topic">Start Topic</a>
+        <a href="lessons/lesson401.php" class="start-topic">Start Topic</a>
       </article>
+        <br>
 
       <!--5: File Permissions -->
       <article class="topic-card">
@@ -73,7 +77,7 @@
         <p class="topic-description">
           Manage access rights and file ownership on web servers using <code>chmod</code> and <code>chown</code> to prevent permission errors.
         </p>
-        <a href="lessons/file-permissions.html" class="start-topic">Start Topic</a>
+        <a href="lessons/lesson501.php  " class="start-topic">Start Topic</a>
       </article>
 
     </div>

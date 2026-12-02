@@ -58,8 +58,19 @@
     color: #F9F5E7;
 }
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 1000px) {
     .site-name-container {
         display: none;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .site-nav {
+        display: none;
+    }
+    .site-name-container {
+        display: flex;
+        justify-self: center;
+        right: 0;
     }
 }
