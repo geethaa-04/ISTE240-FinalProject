@@ -35,6 +35,8 @@
         include("includes/site-header.php")
     ?>
 
+	<?php include("includes/site-nav.php"); ?>
+
 	<main>
 		<h1>Register an Account</h1>
 		<form class="register-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">

@@ -37,6 +37,8 @@
         include("includes/site-header.php");
     ?>
 
+	<?php include("includes/site-nav.php"); ?>
+
 	<main>
 		<h1>
 			Login to Cub Quest

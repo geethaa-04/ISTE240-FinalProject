@@ -13,6 +13,7 @@
           <li><a href="topics.php"><div class="site-nav-button">Topics</div></a></li>
           <li><a href="about.php"><div class="site-nav-button">About Us</div></a></li>
           <li><a href="help.php"><div class="site-nav-button">Help</div></a></li>
+          <li><a href="login.php"><div class="site-nav-button">Login</div></a></li>
         </ul>
       </nav>
 
