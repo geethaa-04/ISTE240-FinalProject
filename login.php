@@ -18,6 +18,11 @@
 			header("Location: php/lesson-list-test.php");
 		}
 	}
+
+	$title = 'Login | Cub Quest';
+    $level = './'; // how many directories down from index? ("../" or "./" or "../../" etc.)
+    $stylesheets = '
+    <link rel="stylesheet" href="css/login.css">'; // stylesheet for specific web page content when needed
 ?>
 
 
@@ -25,40 +30,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <?php 
-    // copy the code (don't include this)
-    
-    // For initializing all CSS files
-    // include this in place of the head section of each page
-    // More specific CSS files can just be linked directly in the page itself
-
-    $title = 'Login | Cub Quest';
-    $level = './'; // how many directories down from index? ("../" or "./" or "../../" etc.)
-    $stylesheets = '
-    <link rel="stylesheet" href="css/login.css">'; // stylesheet for specific web page content when needed
-
     include("includes/initialization.php");
 ?>
 <body>
     <?php 
         include("includes/site-header.php");
     ?>
-	<form action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
-		<div>
-			User Name:
-			<input type="text" name="uname" size="30" />
-		</div>
-		<div>
-			Password:
-			<input type="password" name="pass" size="30" />
-		</div>
-		<div class="clearfix">
-			<input type="reset" value="Reset Form" />
-			<input type="submit" value="Enter Site" />
+
+	<main>
+		<form action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
 			<div>
-			<input type="button" value="Register" onclick="window.location='register.php'" />
+				User Name:
+				<input type="text" name="uname" size="30" />
 			</div>
-		</div>	
-	</form>
+			<div>
+				Password:
+				<input type="password" name="pass" size="30" />
+			</div>
+			<div class="clearfix">
+				<input type="reset" value="Reset Form" />
+				<input type="submit" value="Enter Site" />
+				<div>
+				<input type="button" value="Register" onclick="window.location='register.php'" />
+				</div>
+			</div>	
+		</form>
+	</main>
     <?php 
         include("includes/site-footer.php");
     ?>

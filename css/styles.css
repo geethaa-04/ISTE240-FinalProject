@@ -98,7 +98,8 @@ button,
 .next-button,
 .previous-button,
 .start-topic,
-.get-started {
+.get-started,
+.submit-button {
     display: inline-block;
     padding: 0.75rem 1.5rem;
     border: 2px solid var(--text);
@@ -117,7 +118,8 @@ button:hover,
 .next-button:hover,
 .previous-button:hover,
 .start-topic:hover,
-.get-started:hover {
+.get-started:hover,
+.submit-button:hover {
     background-color: #70434D;
     color: var(--white);
     transform: translateY(-2px);
