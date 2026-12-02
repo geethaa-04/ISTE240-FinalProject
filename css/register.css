@@ -11,3 +11,8 @@ form div.radio {
 .clearfix {
     clear: both;
 }
+
+.register-form {
+    background-color: #e8e0d3;
+    padding: 5em;
+}

@@ -35,27 +35,31 @@
         include("includes/site-header.php")
     ?>
 
-	<form action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
-		<div>
-			User Name:
-			<input type="text" name="uname" size="30" />
-		</div>
-		<div>
-			Password:
-			<input type="password" name="pass" size="30" />
-		</div>
-		<div>
-			Retype Password:
-			<input type="password" name="pass2" size="30" />
-		</div>
-		<div class="clearfix">
-			<input type="reset" value="Reset Form" />
-			<input type="submit" value="Submit Form" />
-		</div>	
-	</form>
+	<main>
+		<h1>Register an Account</h1>
+		<form class="register-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
+			<div>
+				User Name <br>
+				<input type="text" name="uname" size="30" />
+			</div>
+			<div>
+				Password <br>
+				<input type="password" name="pass" size="30" />
+			</div>
+			<div>
+				Retype Password <br>
+				<input type="password" name="pass2" size="30" />
+			</div>
+			<div class="clearfix">
+				<input class="submit-button" type="reset" value="Reset Form" />
+				<input class="submit-button" type="submit" value="Submit Form" />
+			</div>	
+			<br>
+			<div><a class="previous-button" href="login.php">Return to Login</a></div>
+		</form>
 
-    <a href="login.php">Return to Login</a>
-
+	</main>
+	
     <?php  // put this in place of the footer
         include("includes/site-footer.php");
     ?>

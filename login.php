@@ -43,11 +43,11 @@
 		</h1>
 		<form class="login-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
 			<div>
-				<p>User Name</p>
+				User Name <br>
 				<input type="text" name="uname" size="30" />
 			</div>
 			<div>
-				<p>Password</p>
+				Password <br>
 				<input type="password" name="pass" size="30" />
 			</div>
 			<div class="clearfix">
@@ -55,7 +55,7 @@
 				<input class="submit-button" type="submit" value="Enter Site" />
 				<br>
 				<br>
-				
+
 				<input class="submit-button" type="button" value="Register" onclick="window.location='register.php'" />
 				
 			</div>	
