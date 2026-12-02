@@ -126,8 +126,8 @@
     </section>
 
     <div class="next-wrap">
-        <a class="next-button" href="topics.html">
-            Start the first topic
+        <a class="next-button" href="topics.php">
+            View Topics
         </a>
     </div>
 </main>
