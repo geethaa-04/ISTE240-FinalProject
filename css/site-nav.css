@@ -10,6 +10,11 @@ a{
     float: left;
 }
 
+#sidebar {
+    margin-left: 1em;
+    margin-right: 2em;
+}
+
 @media (max-width: 600px) {
     .sidebar-menu {
         display: none;

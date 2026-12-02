@@ -24,13 +24,13 @@
     </a> -->
     
 
-    
+    <!-- Syd's sidebar will go here -->
+    <?php include("includes/site-nav.php"); ?>
 
     <main id="lesson">
         <div class="lesson-layout">
 
-            <!-- Syd's sidebar will go here -->
-            <?php //include("includes/sidebar.php"); ?>
+            
 
             <article class="lesson-content">
 
