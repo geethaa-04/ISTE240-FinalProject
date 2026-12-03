@@ -15,13 +15,13 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<?php include("includes/initialization.php"); // the quiz script is included to be deferred here ?>
+<?php include($level."includes/initialization.php"); // the quiz script is included to be deferred here ?>
 <body>
  
-  <?php include("includes/site-header.php"); ?>
+  <?php include($level."includes/site-header.php"); ?>
   <!-- <a class="skip-link" href="#quiz">Skip to main content</a> -->
 
-  <?php include("includes/site-nav.php"); ?>
+  <?php include($level."includes/site-nav.php"); ?>
 
  
   <main id="quiz">
@@ -145,6 +145,6 @@
     </ol>
   </main>
 
-  <?php include("includes/site-footer.php"); ?>
+  <?php include($level."includes/site-footer.php"); ?>
 </body>
 </html>
