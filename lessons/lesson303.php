@@ -5,7 +5,7 @@
 	    session_start();
     }
 
-    $title = "Navigating Directories | Cub Quest";
+    $title = "Print Working Directory | Cub Quest";
     $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';

@@ -5,7 +5,7 @@
 	    session_start();
     }
 
-    $title = "Navigating Directories | Cub Quest";
+    $title = "Secure Copy File Transfer | Cub Quest";
     $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
