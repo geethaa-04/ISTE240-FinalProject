@@ -108,13 +108,13 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="<?php echo($level); ?>lesson402.php">
+                       href="./lesson402.php">
                         Previous
                     </a>
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="<?php echo($level); ?>lesson404.php">
+                       href="./lesson404.php">
                         Next
                     </a>
 
