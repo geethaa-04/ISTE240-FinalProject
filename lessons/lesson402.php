@@ -1,6 +1,8 @@
 <?php
-    session_name("cub_quest");
-	session_start();
+    if (session_status() === PHP_SESSION_NONE) {
+        session_name("cub_quest");
+	    session_start();
+    }
 
     $title = "Searching Text Patterns | Cub Quest";
     $level = "../";
@@ -120,13 +122,13 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="<?php echo($level); ?>topics.php">
+                       href="lesson401.php">
                         Previous
                     </a>
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="lesson403.php">
                         Next
                     </a>
 

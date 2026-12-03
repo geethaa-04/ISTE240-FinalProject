@@ -2,6 +2,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <?php 
+    header("Cross-Origin-Opener-Policy: same-origin");
+    header("Cross-Origin-Embedder-Policy: require-corp");
     
     session_name("cub_quest");
 	session_start();

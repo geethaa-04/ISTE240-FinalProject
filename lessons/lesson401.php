@@ -1,6 +1,8 @@
 <?php
-    session_name("cub_quest");
-	session_start();
+    if (session_status() === PHP_SESSION_NONE) {
+        session_name("cub_quest");
+	    session_start();
+    }
 
     $title = "Text Processing | Cub Quest";
     $level = "../";
@@ -119,9 +121,8 @@
                         Previous
                     </a>
 
-                    <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="lesson402.php">
                         Next
                     </a>
 
