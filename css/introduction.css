@@ -46,7 +46,7 @@
     text-align: center;
 }
 .intro-card h2 {
-    background-color: #F0DDDC;
+    background-color: #f0babe;
     border-radius: 18px;
     padding: 0.45rem;
     margin: 0 0 1.5rem;
@@ -66,7 +66,7 @@
     grid-template-columns: 210px 1fr;
     gap: 1.5rem;
     align-items: start;
-    background-color: #F0DDDC;
+    background-color: #f0babe;
     border-radius: 28px;
     padding: 1.5rem;
     margin-top: 1.5rem;

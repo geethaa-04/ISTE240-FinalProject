@@ -80,7 +80,7 @@ body.about-page {
 
 /*alternate description box colors*/
 .team-member:nth-child(even) .member-description {
-    background-color: #F0DDDC;
+    background-color: #f0babe;
 }
 
 /*team member name*/
