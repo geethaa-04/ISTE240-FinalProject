@@ -126,7 +126,7 @@
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="lesson502.php">
                         Next
                     </a>
 
