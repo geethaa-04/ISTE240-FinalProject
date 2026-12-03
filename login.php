@@ -45,6 +45,12 @@
 		</h1>
 		<form class="login-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
 			<div>
+				<p>
+					Allows saving of lesson progress and changes to your personal Playground Terminal
+				</p>
+				<hr> <br>
+			</div>
+			<div>
 				User Name <br>
 				<input type="text" name="uname" size="30" />
 			</div>
