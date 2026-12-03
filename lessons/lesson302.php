@@ -36,8 +36,7 @@
                     Listing Directory Contents
                 </h1>
 
-                Detailed Overview: The ls (list) command displays the contents of a directory. By default, running ls prints a simple list of visible file names. Adding command flags allows you to reveal hidden files (files starting with a dot .), view detailed file permissions, file sizes, and modification dates. Code Examples: ls — List visible files in the current folder. ls -la — List all files including hidden files with detailed information. Common Flags & Options: -a — Shows all files, including hidden dotfiles (e.g., .htaccess). -l — Displays detailed long-format output (permissions, owner, size, and date). -h — Prints file sizes in human-readable formats (e.g., KB, MB) when used with -l. Common Errors & Pitfalls: ls: cannot access 'folder_name': No such file or directory: Triggered when attempting to inspect a directory path that does not exist.
-
+                
                 <section class="lesson-section">
                     <h2>Listing Contents?</h2>
                     <p>
@@ -169,7 +168,7 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="topics.html">
+                       href="lesson301.php">
                         Previous
                     </a>
 
