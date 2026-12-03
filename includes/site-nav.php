@@ -64,7 +64,7 @@
         <hr>
 
         <li class="sidebar-topic"><a href="<?php echo($level); ?>topics.php" id="l200" completed="false">Paths</a></li>
-        <li class="sidebar-topic"><a href="<?php echo($level); ?>lessons/lesson201.php" id="l201" completed="false">Absolute and Relative Paths</a></li>
+        <li class="sidebar-subtopic"><a href="<?php echo($level); ?>lessons/lesson201.php" id="l201" completed="false">Absolute and Relative Paths</a></li>
         <li class="sidebar-quiz-link"><a href="<?php echo($level); ?>lessons/paths_quiz.php" id="l299" completed="false">Take Quiz!</a></li>
         <hr>
 
