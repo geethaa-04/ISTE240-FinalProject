@@ -56,20 +56,25 @@
                 </section>
 
                 <section class="lesson-section">
-                    <h2>How to exit a nano editer?</h2>
+                    <h2>How to exit a nano editer</h2>
                     <pre><code>Ctrl + X</code></pre>
-        
+                </section>
 
                 <section class="lesson-section">
-                    <h2>Saving changes in the file</h2>
+                    <h2>How to save changes in nano</h2>
                     <pre><code>Ctrl + O</code></pre> 
+                </section>
 
-                
+                 <section class="lesson-section">
+                    <h2>How to find text inside of a nano editer</h2>
+                    <pre><code>Ctrl + W</code></pre>
+                </section>
+
                 <section class="common-mistakes">
                     <h2>Common Mistakes</h2>
                     <ul>
                         <li>
-                            Confusing Ctrl + O with Ctrl + S: Ctrl + O is the standard.
+                            Confusing Ctrl + O  with Ctrl + S: Ctrl + O is the standard.
                             shortcut to save changes in nano, and pressing Enter afterward confirms
                             the filename.
                         </li>
@@ -92,7 +97,9 @@
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <input class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                        <button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                            Mark Lesson Completed
+                        </button>
                     </form>
                     <hr>
                 </section>
@@ -101,13 +108,13 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="<?php echo($level); ?>topics.php">
+                       href="./lesson402.php">
                         Previous
                     </a>
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson404.php">
+                       href="./lesson404.php">
                         Next
                     </a>
 

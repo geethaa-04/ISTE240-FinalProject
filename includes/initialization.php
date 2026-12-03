@@ -18,5 +18,7 @@
     <script src="<?php echo($level); ?>js/questionMonitor.js" defer></script>
     <script src="<?php echo($level); ?>js/quiz.js" defer></script>
     <script src="<?php echo($level); ?>js/sidebarcollapsible.js" defer></script>
-    <script defer> const level = "<?php echo($level); ?>php/";</script>
+    <script defer> 
+        const level = "<?php echo($level); ?>php/";
+    </script>
 </head>

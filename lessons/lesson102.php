@@ -1,7 +1,9 @@
 
 <?php
-    session_name("cub_quest");
-	session_start();
+    if (session_status() === PHP_SESSION_NONE) {
+        session_name("cub_quest");
+	    session_start();
+    }
 
     $title = "Secure Copy File Transfer | Cub Quest";
     $level = "../";
