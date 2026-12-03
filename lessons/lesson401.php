@@ -1,8 +1,10 @@
 <?php
-    session_name("cub_quest");
-	session_start();
+    if (session_status() === PHP_SESSION_NONE) {
+        session_name("cub_quest");
+	    session_start();
+    }
 
-    $title = "Text Processing | Cub Quest";
+    $title = "Viewing File Contents | Cub Quest";
     $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
@@ -104,7 +106,9 @@
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <input class="submit-button" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                        <?php 
+                            if (isset($_SESSION['name'])) { echo ('<button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false"> Mark Lesson Completed</button>'); }
+                        ?>
                     </form>
                     <hr>
                 </section>
@@ -117,9 +121,8 @@
                         Previous
                     </a>
 
-                    <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="lesson402.php">
                         Next
                     </a>
 

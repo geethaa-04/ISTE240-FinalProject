@@ -5,7 +5,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const lesson = document.getElementById(lessonID);
         if (lesson) {
             lesson.setAttribute('completed', 'true');
-            lesson.style.color = "red";
+            if (lessonID.substring(2) == "99") {
+                topic = document.getElementById(lessonID.substring(0, 2) + "00");
+                topic.setAttribute('completed', true);
+            }
         }
     });
 });

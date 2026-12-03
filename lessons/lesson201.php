@@ -1,14 +1,17 @@
 
 <?php
-    session_name("cub_quest");
-	session_start();
+    if (session_status() === PHP_SESSION_NONE) {
+        session_name("cub_quest");
+	    session_start();
+    }
+    
 
-    $title = "Navigating Directories | Cub Quest";
+    $title = "Relative and Absolute Paths | Cub Quest";
     $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
 
-    $lessonNumber = '303'; // lesson number
+    $lessonNumber = '201'; // lesson number
     $_SESSION['current_lesson'] = (int) $lessonNumber;
 ?>
 
@@ -59,13 +62,13 @@
                     </p>
                     <p>
                         To map out the path, one would first start from being in "home/projecta/" as that is where index.html
-                        is located. Then by backing out with "../", one would now enter the "home/" directory. From there,
+                        is located. Then by moving up with "../", one would now enter the "home/" directory. From there,
                         one would enter the "home/projectb/" directory, then finally to "home/projectb/css/" where style.css can
                         finally be found and referenced.
                     </p>
                     <p>
                         In contrast, The Absolute path
-                        starts from the <strong>root</strong> (/). The root is the bottom-most layer
+                        starts from the <strong>root</strong> (/). The root is the upper-most layer
                         of the filesystem, and all directories and files within the filesystem have
                         their paths branch upwards from there. An example of this would be the location
                         of your Home Directory, being /home/[username]. 
@@ -97,9 +100,9 @@
                 <section class="practice-exercise">
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <button class="submit-button" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
-                            Mark Lesson Completed
-                        </button>
+                        <?php 
+                            if (isset($_SESSION['name'])) { echo ('<button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false"> Mark Lesson Completed</button>'); }
+                        ?>
                     </form>
                     <hr>
                 </section>
@@ -108,7 +111,7 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="../topics.php">
+                       href="<?php echo($level); ?>topics.php">
                         Previous
                     </a>
 
