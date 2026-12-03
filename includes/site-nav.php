@@ -31,7 +31,7 @@
         $stmt = $mysqli->prepare("SELECT lesson_id FROM Group240LessonsCompleted WHERE user_id=$user_id");
         $stmt->execute();
         $stmt->bind_result($lesson_id);
-        
+
         if (empty($user_id)) {
             // throw an error again or smth
 
@@ -57,6 +57,10 @@
 <nav id="sidebar">
     <button type="button" class="sidebar-toggle" id="sidebar-toggle" onclick="expandAndRetract()">></button>
     <ol class="sidebar-menu" id="sidebar-menu">
+        <li class="sidebar-topic"><h3>Networking</h3></li>
+        <li class="sidebar-subtopic"><a href="<?php echo($level); ?>lesson101.php">Secure Shell Remote Login</a></li>
+        <li class="sidebar-subtopic"><a href="<?php echo($level); ?>lesson102.php">Secure Copy File Transfer</a></li>
+        <li class="sidebar-quiz-link"><a href="<?php echo($level); ?>networking_quiz.php">Take Quiz!</a></li>
         <li class="sidebar-topic"><a href="<?php echo($level); ?>topics.php" id="l100" completed="false">Networking</a></li>
         <li class="sidebar-subtopic"><a href="<?php echo($level); ?>lessons/lesson101.php" id="l101" completed="false">Secure Shell Remote Login</a></li>
         <li class="sidebar-subtopic"><a href="<?php echo($level); ?>lessons/lesson102.php"  id="l102" completed="false">Secure Copy File Transfer</a></li>

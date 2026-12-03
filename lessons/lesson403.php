@@ -64,10 +64,10 @@
                     <h2>How to save changes in nano</h2>
                     <pre><code>Ctrl + O</code></pre> 
                 </section>
-                
+
                  <section class="lesson-section">
                     <h2>How to find text inside of a nano editer</h2>
-                    <pre><code>Ctrl + W</code></pre> 
+                    <pre><code>Ctrl + W</code></pre>
                 </section>
 
                 <section class="common-mistakes">
