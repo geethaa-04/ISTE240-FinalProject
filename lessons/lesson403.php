@@ -56,20 +56,25 @@
                 </section>
 
                 <section class="lesson-section">
-                    <h2>How to exit a nano editer?</h2>
+                    <h2>How to exit a nano editer</h2>
                     <pre><code>Ctrl + X</code></pre>
-        
+                </section>
 
                 <section class="lesson-section">
-                    <h2>Saving changes in the file</h2>
+                    <h2>How to save changes in nano</h2>
                     <pre><code>Ctrl + O</code></pre> 
-
+                </section>
                 
+                 <section class="lesson-section">
+                    <h2>How to find text inside of a nano editer</h2>
+                    <pre><code>Ctrl + W</code></pre> 
+                </section>
+
                 <section class="common-mistakes">
                     <h2>Common Mistakes</h2>
                     <ul>
                         <li>
-                            Confusing Ctrl + O with Ctrl + S: Ctrl + O is the standard.
+                            Confusing Ctrl + O  with Ctrl + S: Ctrl + O is the standard.
                             shortcut to save changes in nano, and pressing Enter afterward confirms
                             the filename.
                         </li>
