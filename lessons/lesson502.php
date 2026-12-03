@@ -37,48 +37,42 @@
                 </h1>
 
                 <section class="lesson-section">
-                    <h2>What file permissions can be changed?</h2>
+                    <h2>When to use chown.</h2>
                     <p>
-                        Modifies read, write, and execute permissions for users, groups, and others.
+                        chown should be used when you want to change the user owner and group owner of files or directories.
                     </p>
                 </section>
 
                 <section class="lesson-section">
-                    <h2>Using the cd Command</h2>
+                    <h2>Using the chown Command</h2>
                     <p>
-                        The cd command means "change directory".
-                        It allows you to move into another folder.
+                         chown (change owner) changes the system user and
+                         group ownership of a target file or folder. This
+                         command requires administrator privileges (sudo)
+                         on shared multi-user server environments.
                     </p>
 
                     <h3>Example</h3>
                     <div class="command-example">
-                        <pre><code>cd Documents</code></pre>
+                        <pre><code>sudo chown www-data:www-data index.html </code></pre>
                     </div>
 
                     <h3>Expected Output</h3>
                     <div class="command-output">
-                        <pre>No output if successful.</pre>
+                        <pre>No output if successful. Changes owner of index.html to user www-data.</pre>
                     </div>
                 </section>
 
                 <section class="lesson-section">
-                    <h2>Moving Back One Directory</h2>
+                    <h2>Common Flags & Options:</h2>
                     <p>
-                        To move to the parent directory,
-                        use the following command:
+                        -R — Recursively change ownership for directories and contents.
                     </p>
 
                     <div class="command-example">
-                        <pre><code>cd ..</code></pre>
+                        <pre><code>chmod -R [owner group] [directory]</code></pre>
                     </div>
                 </section>
-
-                <section class="lesson-section">
-                    <h2>Returning Home</h2>
-                    <p>
-                        To return to your home directory,
-                        use this command:
-                    </p>
 
                     <div class="command-example">
                         <pre><code>cd ~</code></pre>
@@ -89,14 +83,7 @@
                     <h2>Common Mistakes</h2>
                     <ul>
                         <li>
-                            Typing an incorrect directory name.
-                        </li>
-                        <li>
-                            Forgetting that UNIX is case-sensitive.
-                        </li>
-                        <li>
-                            Trying to access a directory
-                            that does not exist.
+                            Attempting to change ownership without administrative (sudo) privileges. This triggers an Operation not permitted error.
                         </li>
                     </ul>
                 </section>
@@ -106,8 +93,10 @@
                     <ol>
                         <li>Open your terminal.</li>
                         <li>Navigate to your Documents directory.</li>
-                        <li>Move back using cd ..</li>
-                        <li>Return home using cd ~</li>
+                        <li>Create a text file using touch fileName.txt</li>
+                        <li>View file owner with ls -l</li>
+                        <li>Change permissions using chown user user fileName.txt</li>
+                        <li>View new file owner with ls -l</li>
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
