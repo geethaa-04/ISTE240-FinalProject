@@ -15,7 +15,7 @@
 		if(!empty($res) && password_verify($_POST["pass"], $res)) {
 			$_SESSION["login"] = true;
 			$_SESSION["name"] = $_POST["uname"];
-			header("Location: php/lesson-list-test.php");
+			header("Location: introductionTest.php");
 		}
 	}
 
@@ -46,7 +46,7 @@
 		<form class="login-form" action = "<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
 			<div>
 				<p>
-					Allows saving of lesson progress and changes to your personal Playground Terminal
+					Login to save your Lesson Progress and gain access to the Playground
 				</p>
 				<hr> <br>
 			</div>
