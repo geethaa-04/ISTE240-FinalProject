@@ -72,10 +72,8 @@
     background-color: transparent;
 }
 
-/*hover and active page*/
-.site-nav a:hover,
-.site-nav a.active,
-.site-nav a[aria-current="page"] {
+/*hover effect*/
+.site-nav a:hover {
     background-color: #70434D;
     color: #F9F5E7;
 }
