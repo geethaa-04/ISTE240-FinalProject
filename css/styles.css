@@ -17,7 +17,7 @@ shared styles for all website pages
     --font-body: 'Poppins', sans-serif;
 }
 
-/*labeling for grid*/
+/*shared page grid areas*/
 header{
     grid-area: header;
 }
@@ -26,6 +26,7 @@ body > nav{
 }
 main{
     grid-area: main;
+    min-width: 0;
 }
 footer{
     grid-area: footer;
@@ -49,7 +50,7 @@ body {
     line-height: 1.6;
     /*formatting*/
     display: grid;
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 250px minmax(0, 1fr);
     grid-template-rows: auto auto auto;
     grid-template-areas: "header header"
     "sidebar main"
@@ -57,6 +58,10 @@ body {
 
 }
 
+/*layout when sidebar is collapsed*/
+body.sidebar-collapsed{
+    grid-template-columns: 55px, minmax(0, 1fr);
+}
 
 /*typography*/
 h1, h2, h3, h4, h5, h6 {
@@ -178,7 +183,6 @@ pre {
 @media (max-width: 800px) {
     body {
         font-size: 15px;
-        grid-template-columns: auto;
     }
     #main-content {
         width: min(100% - 1.5rem, 1200px);

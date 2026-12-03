@@ -91,14 +91,14 @@
         <h2 class="quiz-results-title" tabindex="-1">Quiz complete</h2>
         <p class="quiz-score"></p>
         <p class="quiz-best-streak"></p>
+          <button type="button" class="retry-quiz">Try again</button>
+        <br> <br>
         <form class="question-form"> <!-- check if score matches amount of questions as placed in database -->
           <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
           <button type="submit" class="question" data-quiz-id="networking" id="q1"
           name="1" value="" answered-correctly="false">Mark quiz as complete</button>
           <!-- submission button above, just copy the entire form -->
         </form>
-        <br>
-          <button type="button" class="retry-quiz">Try again</button>
       </section>
 
       <noscript>
