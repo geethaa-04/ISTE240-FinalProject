@@ -28,7 +28,7 @@
                     Repeat!
                 </h1>
                 <a class="get-started"
-                   href="introductionTest.php">
+                   href="introductionTest.html">
                     Get Started
                 </a>
             </div>

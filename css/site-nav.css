@@ -4,7 +4,30 @@ ol{
 
 a{
     text-decoration: none;
+    color: #e8e0d3;
 }
+a[completed="true"] {
+    color: #c7998d;
+}
+
+.sidebar-toggle{
+    display: none;
+}
+
+#sidebar{
+    background-color: #A7727D;
+    border-radius: 15px;
+}
+
+li.sidebar-subtopic{
+    padding-left: 25px;
+}
+
+li {
+    padding: 5px;
+}
+
+
 
 #main-content{
     float: left;
@@ -19,5 +42,20 @@ a{
 
     .sidebar-menu {
         display: none;
+    }
+    #sidebar-toggle{
+        display: flex;
+        flex-direction: row;
+        line-height: 80vh;
+        background-color: #A7727D;
+        border: none;
+        font-size: xxx-large;
+        padding: 12px;
+        transition: all 0.5s;
+    }
+
+    #sidebar-toggle:hover{
+        color: #1E1E1E;
+        transform: translateY(+2px);
     }
 }
