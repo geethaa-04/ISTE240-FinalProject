@@ -8,7 +8,7 @@
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
 
-    $lessonNumber = '303'; // lesson number
+    $lessonNumber = '201'; // lesson number
     $_SESSION['current_lesson'] = (int) $lessonNumber;
 ?>
 
@@ -108,7 +108,7 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="../topics.php">
+                       href="<?php echo($level); ?>topics.php">
                         Previous
                     </a>
 

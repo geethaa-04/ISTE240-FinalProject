@@ -15,7 +15,7 @@
     </a> -->
     <?php include("includes/site-header.php"); ?>
 
-    <?php include("includes/site-nav.php"); ?>
+    <?php //include("includes/site-nav.php"); ?>
 
     <main id="about">
         <!--page heading-->
@@ -34,9 +34,12 @@
                      alt="Team member 1">
                 <div class="member-description">
                     <h2>Geetha Yanamala</h2>
-                    <h3>Team Role</h3>
+                    <h3>Project Manager, Graphic Designer</h3>
                     <p>
-                        Blah Blah Blah
+                        Hi Party People! My name's Geetha, a final year CIT major with two concentrations 
+                        (Networking & Databases) and an immersion in Japanese. I enjoy drawing, interior designing,
+                        cooking, crocheting, and picking up extremly difficult tasks (two 21 credit semesters).
+                        toodle-oo!
                     </p>
                 </div>
             </article>
@@ -49,9 +52,11 @@
 
                 <div class="member-description">
                     <h2>Alan Liu</h2>
-                    <h3>Team Role</h3>
+                    <h3>UX/Interaction Designer/Database, Note Taker</h3>
                     <p>
-                        Blah Blah Blah
+                        Hi! I'm Alan, a second-year Computing and Information Technology major 
+                        at RIT. I often draw, noodle on the guitar or piano, or debug poorly 
+                        written code by yours truly in my spare time.
                     </p>
                 </div>
             </article>
@@ -63,9 +68,11 @@
                      alt="Team member 3">
                 <div class="member-description">
                     <h2>Gabi Sainthil</h2>
-                    <h3>Team Role</h3>
+                    <h3>Information Architect, Content Strategist</h3>
                     <p>
-                        Blah Blah Blah
+                        Hi Hi! My name is Gabi Sainthil a second-year Humanities, 
+                        Computing, and Design major at RIT. I am from Long Island, NY and  
+                        I love cooking, baking, reading, and watching movies.
                     </p>
                 </div>
             </article>
@@ -77,9 +84,11 @@
                      alt="Team member 4">
                 <div class="member-description">
                     <h2>Dylan Wang</h2>
-                    <h3>Team Role</h3>
+                    <h3>Information Architect, Content Strategist</h3>
                     <p>
-                        Blah Blah Blah
+                        My name is Dylan and I'm a second year Humanities, computing, 
+                        and design student at RIT! I have two cats and I love to weightlift, 
+                        draw, and being in the great outdoors.
                     </p>
                 </div>
 
@@ -92,9 +101,10 @@
                      alt="Team member 5">
                 <div class="member-description">
                     <h2>Amber Khan</h2>
-                    <h3>Team Role</h3>
+                    <h3>UX/Interaction Designer</h3>
                     <p>
-                        Blah Blah Blah
+                        Hi! My name is Amber, and I’m a third-year mobile app development student. 
+                        In my free time, I love hanging out with my birds and spending quality time with them.
                     </p>
                 </div>
             </article>
@@ -106,7 +116,7 @@
                      alt="Team member 6">
                 <div class="member-description">
                     <h2>Syd Eckert</h2>
-                    <h3>Team Role</h3>
+                    <h3>UX/Interaction Designer</h3>
                     <p>
                         Blah Blah Blah
                     </p>
