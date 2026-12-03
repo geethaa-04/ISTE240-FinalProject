@@ -50,36 +50,9 @@
                 <section class="lesson-section">
                     <h2>Using the pwd Command</h2>
                     <p>
-                        The ls command stands for "Print Working Directory".
+                        The pwd command stands for "Print Working Directory".
                         It shows the <strong>absolute</strong> path from the directory you
                         are currently in.
-                    </p>
-                    <p>
-                        By an Absolute Path, it means the path printed out with <em>pwd</em>
-                        starts from the <strong>root</strong> (/). The root is the bottom-most layer
-                        of the filesystem, and all directories and files within the filesystem have
-                        their paths branch upwards from there. An example of this would be the location
-                        of your Home Directory, being /home/[username]. 
-                    </p>
-                    <p>
-                        A use of the Absolute path other than getting your bearings on where you are current located
-                        and what directories stand between you and the root is to <a href="./lesson301.php">move to any 
-                        location</a> regardless of your current position. Say you were in an unknown location and just
-                        want to cd to Documents. Instead of moving around with ../ and listing out the files when you
-                        change locations in hopes of finding where you want to go, if you already know the absolute path
-                        beforehand you can just use <pre><code>cd /home/[your username]/Documents</code></pre> to move
-                        to there in one command (assuming you are on a Linux system).
-                    </p>
-                    <p>
-                        Another path type than an Absolute Path is a Relative Path, which you would have encountered
-                        back in the lesson on <a href="./lesson301.php">Navigating Directories</a>. For instance, 
-                        you were in a directory "Images" located within your home directory, you could issue a
-                        <a href="./lesson301.php"><pre><code>cd ../</code></pre></a> as a <strong>Relative</strong> path 
-                        from your current location to back out of "Images" into "Home" (~).
-                    </p>
-                    <p>
-                        One way to tell whether or not a path is Absolute or Relative is if it starts with a <strong>/</strong>
-                        or not, as it signifies the root.
                     </p>
 
                     <p>
