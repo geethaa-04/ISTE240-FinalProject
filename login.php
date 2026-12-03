@@ -3,6 +3,23 @@
 	session_name("cub_quest");
 	session_start();
 
+	$alert = "";
+
+	// echo($_SESSION['name']." ".$_POST['logout']);
+
+	if(!empty($_POST['logout'])) {
+		// echo("hit");
+		if (isset($_SESSION['name'])) {
+			
+			$_SESSION = [];
+			session_destroy();
+			session_start();
+			$alert = "<script>alert('You have been successfully logged out!')</script>";
+		} else {
+			$alert = "<script>alert('You are currently not logged in!')</script>";
+		}
+	}
+
     if (!empty($_POST['uname']) && !empty($_POST['pass'])) {
 		require_once('../pinclude/.secrets/dbConn.php');
 
@@ -66,11 +83,18 @@
 
 				<input class="submit-button" type="button" value="Register" onclick="window.location='register.php'" />
 				
+				<br>
+				<br>
+
+				<input class="submit-button" type="submit" name="logout" value="Log Out" />
 			</div>	
 		</form>
 	</main>
     <?php 
         include("includes/site-footer.php");
+		if (!empty($alert)) {
+			echo($alert);
+		}
     ?>
 </body>
 </html>

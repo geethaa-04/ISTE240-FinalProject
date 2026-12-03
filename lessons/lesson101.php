@@ -51,7 +51,7 @@
                     <p>
                         The cd command stands for "Secure Shell". It establishes an encrypted, 
                         secure command-line connection to a remote server. RIT Web & Mobile students use 
-                        ssh to access their university host accounts (people.rit.edu) to publish and 
+                        ssh to access their university host accounts (banjo.rit.edu) to publish and 
                         manage website files.
                     </p>
 
@@ -61,7 +61,7 @@
 
                     <h3>Example</h3>
                     <div class="command-example">
-                        <pre><code>ssh abc1234@people.rit.edu</code></pre>
+                        <pre><code>ssh abc1234@banjo.rit.edu</code></pre>
                     </div>
 
                     <h3>Expected Output</h3>
@@ -83,7 +83,7 @@
                     <h2>Try It Yourself!</h2>
                     <ol>
                         <li>Open your terminal.</li>
-                        <li>ssh into people.rit.edu with your RIT username</li>
+                        <li>ssh into banjo.rit.edu with your RIT username</li>
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">

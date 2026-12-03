@@ -61,7 +61,7 @@
 
                     <h3>Example</h3>
                     <div class="command-example">
-                        <pre><code>scp index.html abc1234@people.rit.edu:~/public_html/ </code></pre>
+                        <pre><code>scp index.html abc1234@banjo.rit.edu:~/public_html/ </code></pre>
                     </div>
 
                     <h3>Expected Output</h3>
@@ -84,7 +84,7 @@
                     </p>
 
                     <div class="command-example">
-                        <pre><code>scp abc1234@people.rit.edu:~/public_html/assets/img.png ./</code></pre>
+                        <pre><code>scp abc1234@banjo.rit.edu:~/public_html/assets/img.png ./</code></pre>
                     </div>
 
                     <h3>Expected Output</h3>
@@ -101,7 +101,7 @@
                     </p>
 
                     <div class="command-example">
-                        <pre><code>scp -r abc1234@people.rit.edu:~/public_html/assets ./</code></pre>
+                        <pre><code>scp -r abc1234@banjo.rit.edu:~/public_html/assets ./</code></pre>
                     </div>
 
                     <h3>Expected Output</h3>
@@ -123,9 +123,9 @@
                     <h2>Try It Yourself!</h2>
                     <ol>
                         <li>Open your terminal.</li>
-                        <li>Send a file from your computer to people.rit.edu</li>
+                        <li>Send a file from your computer to banjo.rit.edu</li>
                         <li>Retrieve the file you just sent but download it to a new location</li>
-                        <li>Send a folder with files from your computer to people.rit.edu</li>
+                        <li>Send a folder with files from your computer to banjo.rit.edu</li>
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
