@@ -8,7 +8,7 @@
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
 
-    $lessonNumber = '301'; // lesson number
+    $lessonNumber = '302'; // lesson number
     $_SESSION['current_lesson'] = (int) $lessonNumber;
 ?>
 
