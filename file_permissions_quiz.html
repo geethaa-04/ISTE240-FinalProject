@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>File Permissions Quiz | Cub Quest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#quiz">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">Cub Quest</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav id="sidebar" aria-label="Lessons">
+    <button type="button" class="sidebar-toggle" aria-label="Toggle lesson menu">&gt;</button>
+    <ol class="sidebar-menu">
+
+      <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Shell Remote Login</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Copy File Transfer</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-networking.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Absolute and Relative Paths</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-paths.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Basic Commands</a></li>
+      <li class="sidebar-subtopic"><a href="">Navigating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Listing Directory Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Printing Working Directory</a></li>
+      <li class="sidebar-subtopic"><a href="">Creating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Removing Files and Directories</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-basic-commands.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Text Processing</a></li>
+      <li class="sidebar-subtopic"><a href="">Viewing File Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Searching Text Patterns</a></li>
+      <li class="sidebar-subtopic"><a href="">Editing Files with Nano</a></li>
+      <li class="sidebar-subtopic"><a href="">Advanced Editing with Vim</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-text-processing.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Ownership</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-file-permissions.html" aria-current="page">Take Quiz!</a></li>
+    </ol>
+  </nav>
+
+  <main id="quiz">
+
+    <div class="quiz-container">
+
+      <h1 class="quiz-title">File Permissions Quiz</h1>
+
+      <div class="quiz-progress">
+        <p id="progress-label">Question 1 of 5</p>
+        <progress value="1" max="5" aria-labelledby="progress-label"></progress>
+      </div>
+
+      <p class="quiz-streak">Streak: <span id="streak-count">0</span> in a row</p>
+
+      <form id="quiz-form" data-correct="a">
+
+        <fieldset class="quiz-options">
+
+          <legend class="quiz-question">Which command sets typical web-readable permissions for the web page index.html?</legend>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="a" required>
+            <span><code>chmod 644 index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="b">
+            <span><code>chmod 777 index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="c">
+            <span><code>chown 644 index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="d">
+            <span><code>chmod -R index.html</code></span>
+          </label>
+
+        </fieldset>
+
+        <button type="submit" class="submit-answer">Check answer</button>
+      </form>
+
+      <div class="quiz-feedback" aria-live="polite" hidden>
+        <p class="quiz-result"></p>
+        <p class="quiz-explanation"></p>
+        <button type="button" class="next-question">Next question</button>
+      </div>
+
+      <section class="quiz-results" hidden>
+        <h2 class="quiz-results-title" tabindex="-1">Quiz complete</h2>
+        <p class="quiz-score"></p>
+        <p class="quiz-best-streak"></p>
+
+        <button type="button" class="mark-complete" data-quiz-id="file-permissions">Mark quiz as complete</button>
+
+        <button type="button" class="retry-quiz">Try again</button>
+      </section>
+
+      <noscript>
+        <p>This quiz needs JavaScript. Turn it on in your browser to check your answers.</p>
+      </noscript>
+
+    </div>
+
+    <ol class="quiz-bank" hidden>
+      <li class="quiz-item">
+        <p class="item-question">Which command sets typical web-readable permissions for the web page index.html?</p>
+        <ul class="item-options">
+          <li data-correct><code>chmod 644 index.html</code></li>
+          <li><code>chmod 777 index.html</code></li>
+          <li><code>chown 644 index.html</code></li>
+          <li><code>chmod -R index.html</code></li>
+        </ul>
+        <p class="item-explanation">644 gives the owner read and write access, and gives the group and others read access. That lets browsers serve the page.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">With permissions set to 755, what can "others" (everyone who is not the owner or in the group) do?</p>
+        <ul class="item-options">
+          <li data-correct>Read and execute</li>
+          <li>Read and write</li>
+          <li>Read only</li>
+          <li>Nothing at all</li>
+        </ul>
+        <p class="item-explanation">755 means the owner can read, write, and execute, while the group and others can read and execute.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Why should you avoid chmod 777 on a web server?</p>
+        <ul class="item-options">
+          <li data-correct>It gives everyone write permission, which is a security risk.</li>
+          <li>It makes the file unreadable to browsers.</li>
+          <li>It deletes the file.</li>
+          <li>It changes the file's owner.</li>
+        </ul>
+        <p class="item-explanation">777 lets every user read, write, and execute the file, so anyone could change it.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Which flag applies a chmod change to a folder and everything inside it?</p>
+        <ul class="item-options">
+          <li data-correct><code>-R</code></li>
+          <li><code>-p</code></li>
+          <li><code>-i</code></li>
+          <li><code>-n</code></li>
+        </ul>
+        <p class="item-explanation">-R applies the change recursively to subdirectories and files, as in chmod -R 755 public_html/.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">You run chown and get "Operation not permitted". What is the most likely cause?</p>
+        <ul class="item-options">
+          <li data-correct>You tried to change ownership without administrator (sudo) privileges.</li>
+          <li>You typed 644 instead of 755.</li>
+          <li>The file name has a capital letter.</li>
+          <li>The folder is empty.</li>
+        </ul>
+        <p class="item-explanation">Changing ownership requires administrator privileges (sudo) on shared servers, so the command is refused without them.</p>
+      </li>
+    </ol>
+  </main>
+
+</body>
+</html>

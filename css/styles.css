@@ -21,7 +21,7 @@ shared styles for all website pages
 header{
     grid-area: header;
 }
-nav{
+body > nav{
     grid-area: sidebar;
 }
 main{
@@ -49,11 +49,11 @@ body {
     line-height: 1.6;
     /*formatting*/
     display: grid;
-    grid-template-columns: 200px 1fr;
+    grid-template-columns: 300px 1fr;
     grid-template-rows: auto auto auto;
     grid-template-areas: "header header"
     "sidebar main"
-    "sidebar footer";
+    "footer footer";
 
 }
 
@@ -98,7 +98,8 @@ button,
 .next-button,
 .previous-button,
 .start-topic,
-.get-started {
+.get-started,
+.submit-button {
     display: inline-block;
     padding: 0.75rem 1.5rem;
     border: 2px solid var(--text);
@@ -117,7 +118,8 @@ button:hover,
 .next-button:hover,
 .previous-button:hover,
 .start-topic:hover,
-.get-started:hover {
+.get-started:hover,
+.submit-button:hover {
     background-color: #70434D;
     color: var(--white);
     transform: translateY(-2px);
@@ -173,7 +175,7 @@ pre {
 }
 
 /*responsive defaults*/
-@media (max-width: 768px) {
+@media (max-width: 800px) {
     body {
         font-size: 15px;
         grid-template-columns: auto;

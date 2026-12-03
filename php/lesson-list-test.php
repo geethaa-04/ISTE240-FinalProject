@@ -44,7 +44,7 @@
         echo("no session name!");
     }
 
-    $title = 'Change the variable $title!';
+    $title = 'lesson list test';
     $level = '../'; // how many directories down from index? ("../" or "./" or "../../" etc.)
     $stylesheets = ''; // stylesheet for specific web page content when needed
 ?>

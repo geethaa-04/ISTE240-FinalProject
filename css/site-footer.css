@@ -1,0 +1,17 @@
+body {
+    min-height: 100dvh;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: center;
+    background-color: #e8e0d3;
+    margin-top: 5vh;
+    
+    position: sticky;
+    top: 100dvh;
+}
+
+.site-footer a {
+    color: #A7727D;
+}

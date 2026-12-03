@@ -1,0 +1,14 @@
+.lesson-section {
+    border: black solid 1px;
+    margin-bottom: 1em;
+    padding: 1em;
+}
+
+.lesson-section a {
+    color: #A7727D;
+    text-decoration: underline;
+}
+
+main {
+    margin-right: 3em;
+}

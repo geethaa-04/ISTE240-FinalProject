@@ -4,8 +4,7 @@
 <?php 
     $title = 'Introduction | Cub Quest';
     $level = './'; // how many directories down from index? ("../" or "./" or "../../" etc.)
-    $stylesheets = '
-    <link rel="stylesheet" href="css/styles.css">'; // stylesheet for specific web page content when needed
+    $stylesheets = ''; // stylesheet for specific web page content when needed
 
     include("includes/initialization.php"); // head include
 ?>
@@ -17,39 +16,7 @@
         include("includes/site-header.php");
   ?>
 
-<nav id="sidebar">
-    <button type="button" class="sidebar-toggle">></button>
-    <ol class="sidebar-menu">
-
-        <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
-        <li class="sidebar-subtopic"><a href="">Secure Shell Remote Login</a></li>
-        <li class="sidebar-subtopic"><a href="">Secure Copy File Transfer</a></li>
-        <li class="sidebar-quiz-link"><a href="">Take Quiz!</a></li>
-
-        <li class="sidebar-topic"><a href="">Absolute and Relative Paths</a></li>
-        <li class="sidebar-quiz-link"><a href="">Take Quiz!</a></li>
-
-        <li class="sidebar-topic"><a href="">Basic Commands</a></li>
-        <li class="sidebar-subtopic"><a href="">Navigating Directories</a></li>
-        <li class="sidebar-subtopic"><a href="">Listing Directory Contents</a></li>
-        <li class="sidebar-subtopic"><a href="">Printing Working Directory</a></li>
-        <li class="sidebar-subtopic"><a href="">Creating Directories</a></li>
-        <li class="sidebar-subtopic"><a href="">Removing Files and Directories</a></li>
-        <li class="sidebar-quiz-link"><a href="">Take Quiz!</a></li>
-
-        <li class="sidebar-topic"><a href="">Text Processing</a></li>
-        <li class="sidebar-subtopic"><a href="">Viewing File Contents</a></li>
-        <li class="sidebar-subtopic"><a href="">Searching Text Patterns</a></li>
-        <li class="sidebar-subtopic"><a href="">Editing files with Nano</a></li>
-        <li class="sidebar-subtopic"><a href="">Advanced Editing with Vim</a></li>
-        <li class="sidebar-quiz-link"><a href="">Take Quiz!</a></li>
-
-        <li class="sidebar-topic"><a href="">File Permissions</a></li>
-        <li class="sidebar-subtopic"><a href="">Changing File Permissions</a></li>
-        <li class="sidebar-subtopic"><a href="">Changing File Ownership</a></li>
-        <li class="sidebar-quiz-link"><a href="">Take Quiz!</a></li>
-    </ol>
-</nav>
+  <?php include("includes/site-nav.php"); ?>
 
   <main id="introduction">
     <div class="intro-header">

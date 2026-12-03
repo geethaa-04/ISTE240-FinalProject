@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Processing Quiz | Cub Quest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#quiz">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">Cub Quest</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav id="sidebar" aria-label="Lessons">
+    <button type="button" class="sidebar-toggle" aria-label="Toggle lesson menu">&gt;</button>
+    <ol class="sidebar-menu">
+
+      <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Shell Remote Login</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Copy File Transfer</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-networking.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Absolute and Relative Paths</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-paths.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Basic Commands</a></li>
+      <li class="sidebar-subtopic"><a href="">Navigating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Listing Directory Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Printing Working Directory</a></li>
+      <li class="sidebar-subtopic"><a href="">Creating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Removing Files and Directories</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-basic-commands.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Text Processing</a></li>
+      <li class="sidebar-subtopic"><a href="">Viewing File Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Searching Text Patterns</a></li>
+      <li class="sidebar-subtopic"><a href="">Editing Files with Nano</a></li>
+      <li class="sidebar-subtopic"><a href="">Advanced Editing with Vim</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-text-processing.html" aria-current="page">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Ownership</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-file-permissions.html">Take Quiz!</a></li>
+    </ol>
+  </nav>
+
+  <main id="quiz">
+
+    <div class="quiz-container">
+
+      <h1 class="quiz-title">Text Processing Quiz</h1>
+
+      <div class="quiz-progress">
+        <p id="progress-label">Question 1 of 5</p>
+        <progress value="1" max="5" aria-labelledby="progress-label"></progress>
+      </div>
+
+      <p class="quiz-streak">Streak: <span id="streak-count">0</span> in a row</p>
+
+      <form id="quiz-form" data-correct="a">
+
+        <fieldset class="quiz-options">
+
+          <legend class="quiz-question">Which command prints the contents of index.html with line numbers?</legend>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="a" required>
+            <span><code>cat -n index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="b">
+            <span><code>ls -n index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="c">
+            <span><code>nano -n index.html</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="d">
+            <span><code>ls -l index.html</code></span>
+          </label>
+
+        </fieldset>
+
+        <button type="submit" class="submit-answer">Check answer</button>
+      </form>
+
+      <div class="quiz-feedback" aria-live="polite" hidden>
+        <p class="quiz-result"></p>
+        <p class="quiz-explanation"></p>
+        <button type="button" class="next-question">Next question</button>
+      </div>
+
+      <section class="quiz-results" hidden>
+        <h2 class="quiz-results-title" tabindex="-1">Quiz complete</h2>
+        <p class="quiz-score"></p>
+        <p class="quiz-best-streak"></p>
+
+        <button type="button" class="mark-complete" data-quiz-id="text-processing">Mark quiz as complete</button>
+
+        <button type="button" class="retry-quiz">Try again</button>
+      </section>
+
+      <noscript>
+        <p>This quiz needs JavaScript. Turn it on in your browser to check your answers.</p>
+      </noscript>
+
+    </div>
+
+    <ol class="quiz-bank" hidden>
+      <li class="quiz-item">
+        <p class="item-question">Which command prints the contents of index.html with line numbers?</p>
+        <ul class="item-options">
+          <li data-correct><code>cat -n index.html</code></li>
+          <li><code>ls -n index.html</code></li>
+          <li><code>nano -n index.html</code></li>
+          <li><code>ls -l index.html</code></li>
+        </ul>
+        <p class="item-explanation">cat prints a file to the terminal, and the -n flag numbers all of the output lines.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Which command finds every line containing the word container in style.css?</p>
+        <ul class="item-options">
+          <li data-correct><code>grep "container" style.css</code></li>
+          <li><code>cat "container" style.css</code></li>
+          <li><code>nano "container" style.css</code></li>
+          <li><code>vim "container" style.css</code></li>
+        </ul>
+        <p class="item-explanation">grep searches a file for lines that match a pattern. The other commands would open or print the files named, not search them.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Which grep flag ignores uppercase and lowercase differences?</p>
+        <ul class="item-options">
+          <li data-correct><code>-i</code></li>
+          <li><code>-n</code></li>
+          <li><code>-r</code></li>
+          <li><code>-b</code></li>
+        </ul>
+        <p class="item-explanation">-i ignores case. For comparison, -n adds line numbers and -r searches directories recursively.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">You edited a file in nano. Which shortcut saves your changes (WriteOut)?</p>
+        <ul class="item-options">
+          <li data-correct><code>Ctrl + O</code></li>
+          <li><code>Ctrl + X</code></li>
+          <li><code>Ctrl + W</code></li>
+          <li><code>Ctrl + K</code></li>
+        </ul>
+        <p class="item-explanation">Ctrl + O writes out (saves) the file. Ctrl + X exits nano, and Ctrl + W searches for text inside the file.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">You open a file in vim and cannot type anything. What should you do?</p>
+        <ul class="item-options">
+          <li data-correct>Press i to enter Insert Mode.</li>
+          <li>Press Esc to enter Insert Mode.</li>
+          <li>Type :q! to start typing.</li>
+          <li>Press Ctrl + O to start typing.</li>
+        </ul>
+        <p class="item-explanation">vim starts in Command Mode, where keys are commands instead of text. Press i to switch to Insert Mode, and press Esc to go back to Command Mode.</p>
+      </li>
+    </ol>
+  </main>
+
+</body>
+</html>

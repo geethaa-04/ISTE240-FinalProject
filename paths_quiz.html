@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Absolute and Relative Paths Quiz | Cub Quest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#quiz">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">Cub Quest</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav id="sidebar" aria-label="Lessons">
+    <button type="button" class="sidebar-toggle" aria-label="Toggle lesson menu">&gt;</button>
+    <ol class="sidebar-menu">
+
+      <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Shell Remote Login</a></li>
+      <li class="sidebar-subtopic"><a href="">Secure Copy File Transfer</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-networking.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Absolute and Relative Paths</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-paths.html" aria-current="page">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Basic Commands</a></li>
+      <li class="sidebar-subtopic"><a href="">Navigating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Listing Directory Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Printing Working Directory</a></li>
+      <li class="sidebar-subtopic"><a href="">Creating Directories</a></li>
+      <li class="sidebar-subtopic"><a href="">Removing Files and Directories</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-basic-commands.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">Text Processing</a></li>
+      <li class="sidebar-subtopic"><a href="">Viewing File Contents</a></li>
+      <li class="sidebar-subtopic"><a href="">Searching Text Patterns</a></li>
+      <li class="sidebar-subtopic"><a href="">Editing Files with Nano</a></li>
+      <li class="sidebar-subtopic"><a href="">Advanced Editing with Vim</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-text-processing.html">Take Quiz!</a></li>
+
+      <li class="sidebar-topic"><a href="">File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Permissions</a></li>
+      <li class="sidebar-subtopic"><a href="">Changing File Ownership</a></li>
+      <li class="sidebar-quiz-link"><a href="quiz-file-permissions.html">Take Quiz!</a></li>
+    </ol>
+  </nav>
+
+  <main id="quiz">
+
+    <div class="quiz-container">
+
+      <h1 class="quiz-title">Absolute and Relative Paths Quiz</h1>
+
+      <div class="quiz-progress">
+        <p id="progress-label">Question 1 of 4</p>
+        <progress value="1" max="4" aria-labelledby="progress-label"></progress>
+      </div>
+
+      <p class="quiz-streak">Streak: <span id="streak-count">0</span> in a row</p>
+
+      <form id="quiz-form" data-correct="c">
+
+        <fieldset class="quiz-options">
+
+          <legend class="quiz-question">Which character always appears at the very beginning of an absolute path in a UNIX file system?</legend>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="a" required>
+            <span><code>.</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="b">
+            <span><code>~</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="c">
+            <span><code>/</code></span>
+          </label>
+
+          <label class="quiz-option">
+            <input type="radio" name="answer" value="d">
+            <span><code>..</code></span>
+          </label>
+
+        </fieldset>
+
+        <button type="submit" class="submit-answer">Check answer</button>
+      </form>
+
+      <div class="quiz-feedback" aria-live="polite" hidden>
+        <p class="quiz-result"></p>
+        <p class="quiz-explanation"></p>
+        <button type="button" class="next-question">Next question</button>
+      </div>
+
+      <section class="quiz-results" hidden>
+        <h2 class="quiz-results-title" tabindex="-1">Quiz complete</h2>
+        <p class="quiz-score"></p>
+        <p class="quiz-best-streak"></p>
+
+        <button type="button" class="mark-complete" data-quiz-id="paths">Mark quiz as complete</button>
+
+        <button type="button" class="retry-quiz">Try again</button>
+      </section>
+
+      <noscript>
+        <p>This quiz needs JavaScript. Turn it on in your browser to check your answers.</p>
+      </noscript>
+
+    </div>
+
+    <ol class="quiz-bank" hidden>
+      <li class="quiz-item">
+        <p class="item-question">Which character always appears at the very beginning of an absolute path in a UNIX file system?</p>
+        <ul class="item-options">
+          <li><code>.</code></li>
+          <li><code>~</code></li>
+          <li data-correct><code>/</code></li>
+          <li><code>..</code></li>
+        </ul>
+        <p class="item-explanation">An absolute path always begins with a forward slash (/), which represents the top-level root directory and traces the complete location of a file regardless of your current directory.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">You are currently inside /home/abc1234/public_html/css and want to navigate up one level to public_html using a relative path. Which command should you use?</p>
+        <ul class="item-options">
+          <li><code>cd /public_html</code></li>
+          <li data-correct><code>cd ..</code></li>
+          <li><code>cd .</code></li>
+          <li><code>cd ~</code></li>
+        </ul>
+        <p class="item-explanation">In relative path notation, .. represents the parent directory one level above your current working directory, whereas adding a leading / tells the terminal to look at the root of the entire server.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Which symbol is a shortcut for the current user's home directory?</p>
+        <ul class="item-options">
+          <li data-correct><code>~</code></li>
+          <li><code>/</code></li>
+          <li><code>.</code></li>
+          <li><code>..</code></li>
+        </ul>
+        <p class="item-explanation">~ represents your home directory (for example, /home/abc1234). The / on its own is the top-level root directory, which is a different place.</p>
+      </li>
+
+      <li class="quiz-item">
+        <p class="item-question">Your page works on your laptop, but its stylesheet breaks after you upload it to the web server. The link in your HTML is /Users/name/Desktop/style.css. What is the best fix?</p>
+        <ul class="item-options">
+          <li data-correct>Use a relative path such as css/style.css.</li>
+          <li>Set the file to chmod 777.</li>
+          <li>Use an absolute path that starts with a forward slash.</li>
+          <li>Rename the file to style.html.</li>
+        </ul>
+        <p class="item-explanation">A path like /Users/name/Desktop/style.css only exists on your own computer. A relative path such as css/style.css points to the file's location inside your website folder, so it still works once the site is uploaded.</p>
+      </li>
+    </ol>
+  </main>
+
+</body>
+</html>

@@ -16,3 +16,8 @@ form div.radio {
 .clearfix {
     clear: both;
 }
+
+.login-form {
+    background-color: #e8e0d3;
+    padding: 5em;
+}
