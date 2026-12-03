@@ -36,6 +36,7 @@ li {
 }
 
 @media (max-width: 800px) {
+
     .sidebar-menu {
         display: none;
     }
@@ -52,5 +53,6 @@ li {
 
     #sidebar-toggle:hover{
         color: #1E1E1E;
+        transform: translateY(+2px);
     }
 }

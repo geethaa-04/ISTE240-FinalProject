@@ -50,7 +50,7 @@ body {
     line-height: 1.6;
     /*formatting*/
     display: grid;
-    grid-template-columns: 250px minmax(0, 1fr);
+    grid-template-columns: auto minmax(0, 1fr);
     grid-template-rows: auto auto auto;
     grid-template-areas: "header header"
     "sidebar main"
@@ -59,9 +59,9 @@ body {
 }
 
 /*layout when sidebar is collapsed*/
-body.sidebar-collapsed{
+/*body.sidebar-collapsed{
     grid-template-columns: 55px, minmax(0, 1fr);
-}
+}*/
 
 /*typography*/
 h1, h2, h3, h4, h5, h6 {

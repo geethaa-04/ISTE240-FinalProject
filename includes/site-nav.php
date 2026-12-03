@@ -9,9 +9,8 @@
 ?>
 
 <nav id="sidebar">
-    <button type="button" class="sidebar-toggle" id="sidebar-toggle">></button>
-    <ol class="sidebar-menu">
-
+    <button type="button" class="sidebar-toggle" id="sidebar-toggle" onclick="expandAndRetract()">></button>
+    <ol class="sidebar-menu" id="sidebar-menu">
         <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
         <li class="sidebar-subtopic"><a href="">Secure Shell Remote Login</a></li>
         <li class="sidebar-subtopic"><a href="">Secure Copy File Transfer</a></li>
