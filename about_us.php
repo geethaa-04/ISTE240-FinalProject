@@ -118,7 +118,8 @@
                     <h2>Syd Eckert</h2>
                     <h3>UX/Interaction Designer</h3>
                     <p>
-                        Blah Blah Blah
+                        Hello! My name is Syd. I’m a third-year Human Centered Computing student at RIT. 
+                        I like painting, hiking, old movies, and doing improv.
                     </p>
                 </div>
             </article>

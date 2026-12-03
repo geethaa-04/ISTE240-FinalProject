@@ -161,9 +161,9 @@
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
-                            Mark Lesson Completed
-                        </button>
+                        <?php 
+                            if (isset($_SESSION['name'])) { echo ('<button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false"> Mark Lesson Completed</button>'); }
+                        ?>
                     </form>
                     <hr>
                 </section>

@@ -84,8 +84,12 @@
 
         <form class="question-form"> <!-- check if score matches amount of questions as placed in database -->
           <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-          <button type="submit" class="question" data-quiz-id="networking" id="q1"
-          name="1" value="" answered-correctly="false">Mark quiz as complete</button>
+          <?php
+            if (isset($_SESSION['name'])) {
+              echo ('<button type="submit" class="question" data-quiz-id="networking" id="q1"
+            name="1" value="" answered-correctly="false">Mark quiz as complete</button>');
+            }
+          ?>
           <!-- submission button above, just copy the entire form -->
         </form>
       </section>
