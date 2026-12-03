@@ -38,62 +38,55 @@
 
                 
                 <section class="lesson-section">
-                    <h2>Knowing Your Location</h2>
+                    <h2>Deletion and Cleanup</h2>
                     <p>
-                        As it is hard to keep track of your current location within a
-                        command line, it is important to know how to get your current
-                        location within the entire filesystem. Within UNIX, the 
-                        <strong>pwd</strong> command is used for this.
+                        As much as being able to add your <a href="./lesson102.php">created files into the server</a> is important,
+                        it is equally as important to be able to remove such files and directories that are no longer needed
+                        as well.
                     </p>
                 </section>
 
                 <section class="lesson-section">
-                    <h2>Using the pwd Command</h2>
+                    <h2>Using the rm Command</h2>
                     <p>
-                        The ls command stands for "Print Working Directory".
-                        It shows the <strong>absolute</strong> path from the directory you
-                        are currently in.
-                    </p>
-                    <p>
-                        By an Absolute Path, it means the path printed out with <em>pwd</em>
-                        starts from the <strong>root</strong> (/). The root is the bottom-most layer
-                        of the filesystem, and all directories and files within the filesystem have
-                        their paths branch upwards from there. An example of this would be the location
-                        of your Home Directory, being /home/[username]. 
-                    </p>
-                    <p>
-                        A use of the Absolute path other than getting your bearings on where you are current located
-                        and what directories stand between you and the root is to <a href="./lesson301.php">move to any 
-                        location</a> regardless of your current position. Say you were in an unknown location and just
-                        want to cd to Documents. Instead of moving around with ../ and listing out the files when you
-                        change locations in hopes of finding where you want to go, if you already know the absolute path
-                        beforehand you can just use <pre><code>cd /home/[your username]/Documents</code></pre> to move
-                        to there in one command (assuming you are on a Linux system).
-                    </p>
-                    <p>
-                        Another path type than an Absolute Path is a Relative Path, which you would have encountered
-                        back in the lesson on <a href="./lesson301.php">Navigating Directories</a>. For instance, 
-                        you were in a directory "Images" located within your home directory, you could issue a
-                        <a href="./lesson301.php"><pre><code>cd ../</code></pre></a> as a <strong>Relative</strong> path 
-                        from your current location to back out of "Images" into "Home" (~).
-                    </p>
-                    <p>
-                        One way to tell whether or not a path is Absolute or Relative is if it starts with a <strong>/</strong>
-                        or not, as it signifies the root.
+                        The ls command stands for "Remove".
+                        Deletes specified files or directories <strong>PERMANENTLY</strong> from the file system.
+                        Unlike Windows or Mac, files in UNIX, when deleted, are deleted <strong>FOREVER</strong>,
+                        not moved to a recycling bin.
                     </p>
 
                     <p>
-                        Syntax Format: pwd
+                        Syntax Format: rm [options] path/to/filename
                     </p>
 
                     <h3>Example</h3>
                     <div class="command-example">
-                        <pre><code>pwd</code></pre>
+                        <pre><code>rm old_index.html</code></pre>
                     </div>
 
-                    <h3>Expected Output</h3>
+                    <h3>Expected Result</h3>
                     <div class="command-output">
-                        <pre>The absolute path of your current directory</pre>
+                        <pre>The single file old_index.html is removed</pre>
+                    </div>
+                </section>
+
+                <section class="lesson-section">
+                    <h2>Directory Removal</h2>
+                    <p>
+                        With the [option] <em>-r</em>, entire directories can be deleted
+                        Recursively (all files and subdirectories within along with the directory itself).
+                        Attempting to delete a directory without this option will result in an error, as
+                        the files within will prevent the directory to be deleted.
+                    </p>
+
+                    <h3>Example</h3>
+                    <div class="command-example">
+                        <pre><code>rm -r old_assets</code></pre>
+                    </div>
+
+                    <h3>Expected Result</h3>
+                    <div class="command-output">
+                        <pre>The directory "old_assets" and all asset files within will be deleted</pre>
                     </div>
                 </section>
 
@@ -101,7 +94,10 @@
                     <h2>Common Mistakes</h2>
                     <ul>
                         <li>
-                            Forgetting the output path is an absolute path
+                            Removing a file or directory that you didn't mean to (Think twice before pressing enter!)
+                        </li>
+                        <li>
+                            Forgetting -R when attempting to delete a directory
                         </li>
                     </ul>
                 </section>
@@ -110,9 +106,12 @@
                     <h2>Try It Yourself!</h2>
                     <ol>
                         <li>Open your <a href="<?php echo($level); ?>playground.php" target="_blank">terminal</a>.</li>
-                        <li>View your current location in the filesystem</li>
-                        <li>Navigate to another directory</li>
-                        <li>View your current location in the filesystem again</li>
+                        <li>Navigate to an unused file or create one with "touch tempfile.txt"</li>
+                        <li>Attempt to remove the file</li>
+                        <li>Navigate to an unused directory or create one with "mkdir temp"</li>
+                        <li>Create a file if there aren't files already within</li>
+                        <li>Attempt to remove the directory without the -r option</li>
+                        <li>Attempt to remove the directory with the -r option</li>
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
@@ -125,13 +124,13 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="lesson302.php">
+                       href="lesson304.php">
                         Previous
                     </a>
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson304.php">
+                       href="basic_commands_quiz.php">
                         Next
                     </a>
 

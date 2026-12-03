@@ -125,13 +125,13 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="lesson302.php">
+                       href="lesson303.php">
                         Previous
                     </a>
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson304.php">
+                       href="lesson305.php">
                         Next
                     </a>
 
