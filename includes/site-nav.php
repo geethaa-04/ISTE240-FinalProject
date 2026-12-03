@@ -9,7 +9,7 @@
 ?>
 
 <nav id="sidebar">
-    <button type="button" class="sidebar-toggle">></button>
+    <button type="button" class="sidebar-toggle" id="sidebar-toggle">></button>
     <ol class="sidebar-menu">
 
         <li class="sidebar-topic"><a href="lesson.html">Networking</a></li>
