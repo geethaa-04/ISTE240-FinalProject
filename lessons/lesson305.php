@@ -115,7 +115,7 @@
                     </ol>
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <input class="submit-button" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                        <input class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
                     </form>
                     <hr>
                 </section>

@@ -97,7 +97,7 @@
                 <section class="practice-exercise">
                     <form class="question-form">
                         <input type="hidden" name="lessonNumber" value="<?php echo ((int)$lessonNumber); ?>">
-                        <button class="submit-button" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
+                        <button class="question" type="submit" id="q1" name="1" value="Completed Exercise" answered-correctly="false">
                             Mark Lesson Completed
                         </button>
                     </form>

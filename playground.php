@@ -2,12 +2,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <?php 
+    
+    session_name("cub_quest");
+	session_start();
+
     $title = 'Introduction | Cub Quest';
     $level = './'; // how many directories down from index? ("../" or "./" or "../../" etc.)
     $stylesheets = '
     <link rel="stylesheet" href="css/terminal.css">'; // stylesheet for specific web page content when needed
 
     include("includes/initialization.php"); 
+
+    if (!isset($_SESSION['name'])) {
+        header("Location: ./login.php");
+    }
 ?>
 
 <body>
@@ -22,7 +30,7 @@
     <main id="main-content">
         <h1>Playground</h1>
         <p>
-            A full interactable console.<br>
+            A full interactable console. It will not save on tab close<br>
             It may take a few moments to load...
         </p>
         <?php include("includes/terminal.php"); ?>
