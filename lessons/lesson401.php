@@ -2,7 +2,7 @@
     session_name("cub_quest");
 	session_start();
 
-    $title = "Text Processing | Cub Quest";
+    $title = "Viewing File Contents | Cub Quest";
     $level = "../";
     $stylesheets = '
     <link rel="stylesheet" href="../css/lesson-base.css">';
