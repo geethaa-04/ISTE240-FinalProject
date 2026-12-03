@@ -128,7 +128,7 @@
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="file_permissions_quiz.php">
                         Next
                     </a>
 

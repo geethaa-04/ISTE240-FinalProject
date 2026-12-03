@@ -37,14 +37,14 @@
                 </h1>
 
                 <section class="lesson-section">
-                    <h2>Chmod Command</h2>
+                    <h2>chmod Command</h2>
                     <p>
                         Chmod modifies read, write, and execute permissions for users, groups, and others.
                     </p>
                 </section>
 
                 <section class="lesson-section">
-                    <h2>Using the cd Command</h2>
+                    <h2>Using the chmod Command</h2>
                     <p>
                         The chmod (change mode) command controls access
                         rights to files and directories. On public web
@@ -124,7 +124,7 @@
 
                     <!-- Next lesson routing is not yet -->
                     <a class="next-button"
-                       href="lesson302.php">
+                       href="lesson502.php">
                         Next
                     </a>
 
