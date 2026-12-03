@@ -122,7 +122,7 @@
                      aria-label="Lesson navigation">
 
                     <a class="previous-button"
-                       href="topics.html">
+                       href="<?php echo($level); ?>topics.php">
                         Previous
                     </a>
 

@@ -4,6 +4,11 @@
     padding: 1em;
 }
 
+.lesson-section a {
+    color: #A7727D;
+    text-decoration: underline;
+}
+
 main {
     margin-right: 3em;
 }
