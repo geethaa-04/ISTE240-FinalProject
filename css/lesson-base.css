@@ -12,3 +12,7 @@
 main {
     margin-right: 3em;
 }
+
+.question[answered-correctly=true] {
+    background-color: #b5a9ab;
+}

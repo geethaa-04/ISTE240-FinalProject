@@ -1,0 +1,9 @@
+
+/* 
+Not an actual question, this is for marking the lesson as complete
+Due to a few variable naming schemes not being thought through clearly, this
+is what we are stuck with. I'm sorry :/
+*/
+.question[answered-correctly=true] {
+    background-color: #b5a9ab;
+}

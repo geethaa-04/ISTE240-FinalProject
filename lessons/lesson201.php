@@ -48,7 +48,9 @@
                         would typically find in a graphical based filesystem like File Explorer in Windows.
                         There are two types of paths used, being the Absolute and Relative paths.
                     </p>
+                </section>
 
+                <section class="lesson-section">
                     <p>
                         The Relative Path starts from your or a file's current location, or directory. 
                         This means it isn't fixed to a single point, and paths to different files can vary from 
@@ -66,6 +68,9 @@
                         one would enter the "home/projectb/" directory, then finally to "home/projectb/css/" where style.css can
                         finally be found and referenced.
                     </p>
+                </section>
+
+                <section class="lesson-section">
                     <p>
                         In contrast, The Absolute path
                         starts from the <strong>root</strong> (/). The root is the upper-most layer
@@ -82,6 +87,9 @@
                         beforehand you can just use <pre><code>cd /home/[your username]/Documents</code></pre> to move
                         to there in one command (assuming you are on a Linux system).
                     </p>
+                </section>
+
+                <section class="lesson-section">
                     <p>
                         One way to tell whether or not a path is Absolute or Relative is if it starts with a <strong>/</strong>
                         or not, as it signifies the root.
