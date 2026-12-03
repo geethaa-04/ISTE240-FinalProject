@@ -17,8 +17,6 @@
     <!--shared header structure-->
     <?php include("includes/site-header.php"); ?>
 
-    <?php include("includes/site-nav.php"); ?>
-
     <main id="main-content">
         <section id="home" class="hero">
             <!--left: slogan-->
