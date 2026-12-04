@@ -45,17 +45,17 @@
           <label class="quiz-option">
             <input type="radio" name="answer" value="a" required>
             <span><code>cat -n index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="b">
             <span><code>ls -n index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="c">
             <span><code>nano -n index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="d">

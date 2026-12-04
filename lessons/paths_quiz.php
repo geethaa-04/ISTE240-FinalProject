@@ -45,17 +45,17 @@
           <label class="quiz-option">
             <input type="radio" name="answer" value="a" required>
             <span><code>.</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="b">
             <span><code>~</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="c">
             <span><code>/</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="d">

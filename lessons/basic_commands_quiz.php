@@ -45,17 +45,17 @@
           <label class="quiz-option">
             <input type="radio" name="answer" value="a" required>
             <span><code>ls</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="b">
             <span><code>ls -la</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="c">
             <span><code>ls -h</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="d">

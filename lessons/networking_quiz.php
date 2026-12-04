@@ -56,17 +56,17 @@
           <label class="quiz-option">
             <input type="radio" name="answer" value="a" required>
             <span><code>ssh</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="b">
             <span><code>scp</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="c">
             <span><code>grep</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="d">

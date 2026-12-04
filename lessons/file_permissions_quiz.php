@@ -45,17 +45,17 @@
           <label class="quiz-option">
             <input type="radio" name="answer" value="a" required>
             <span><code>chmod 644 index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="b">
             <span><code>chmod 777 index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="c">
             <span><code>chown 644 index.html</code></span>
-          </label>
+          </label> <br>
 
           <label class="quiz-option">
             <input type="radio" name="answer" value="d">
