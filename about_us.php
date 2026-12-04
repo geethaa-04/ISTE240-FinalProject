@@ -96,9 +96,9 @@
 
             <!--Amber-->
             <article class="team-member">
-                <img class="member-photo"
-                     src="images/amber.png"
-                     alt="Team member 5">
+                <div class="member-5-frame">
+                    <img src="images/amber.jpeg" alt="Team member 5">
+                </div>
                 <div class="member-description">
                     <h2>Amber Khan</h2>
                     <h3>UX/Interaction Designer</h3>
