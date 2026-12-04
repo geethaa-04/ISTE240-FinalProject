@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let submitted = false;
 
     function checkAllQuestions() {
-        console.log("checking questions");
+        // console.log("checking questions");
         
         if (questions.length === 0) return; // no quesstions in this page
         if (submitted) return;
@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
     async function lessonComplete() {
         // get the php to do stuff
         // fetch because php is only serverside
-        console.log("lessons complete client side");
+        // console.log("lessons complete client side");
         try {
             await fetch(completionUrl, {
                 method: 'POST'
@@ -54,7 +54,7 @@ Array.from(document.getElementsByClassName("question-form")).forEach(qgroup => {
 
         const questionData = new FormData(event.target, event.submitter);
         
-        console.log([...questionData.entries()]);
+        // console.log([...questionData.entries()]);
 
         fetch(validatorUrl, {
             method: 'POST',
@@ -62,7 +62,7 @@ Array.from(document.getElementsByClassName("question-form")).forEach(qgroup => {
         })
         .then(response => response.text())
         .then(text => {
-            console.log("Raw PHP response:", text);
+            // console.log("Raw PHP response:", text);
             const data = JSON.parse(text);
             
             data.forEach(correct => {

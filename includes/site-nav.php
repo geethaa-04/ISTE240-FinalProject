@@ -92,6 +92,7 @@
     </ol>
     <script>
         const completedLessons = <?php echo(json_encode($completed_lessons)); ?>;
+        const currentLesson = <?php echo(json_encode($lessonNumber)); ?>
     </script>
-    <script src="<?php echo($level); ?>js/lessonsListInitializer.js"></script>
+    <script class="lessonlistupdater" src="<?php echo($level); ?>js/lessonsListInitializer.js"></script>
 </nav>

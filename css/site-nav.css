@@ -6,7 +6,7 @@ a{
     text-decoration: none;
     color: #e8e0d3;
 }
-a[completed="true"] {
+#sidebar a[completed="true"] {
     color: #c7998d;
 }
 
